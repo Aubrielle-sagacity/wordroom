@@ -1,0 +1,6 @@
+{
+"recall":[["Your bike’s in the garage, right next to my car.","室友说你的自行车在哪儿？","车库里，就在室友的汽车旁边。"],["Our building manager resigned last Friday.","公寓经理做了什么？","经理上周五辞职了。"],["They assigned a technician to my building.","谁被派到了哪里？","他们安排了一名技师来我住的楼。"]],
+"pair":[{"word":"resign","pos":"v.","ipa":"/rɪˈzaɪn/","meaning":"辞职；辞去职务","scene":"自己离开岗位，留意中间的 /z/ 音。","rows":[["常见搭配","resign from a job 辞职，resign as manager 辞去经理一职。正式通知里常用 resign，口语常说 quit my job。"],["动词变化","三单 resigns　过去式和过去分词 resigned　-ing 形式 resigning"],["相关词","resignation 辞职"]],"ex":[["工作变动","Our building manager <em>resigned</em> last Friday.","我们的公寓经理上周五辞职了。"]]},
+{"word":"assign","pos":"v.","ipa":"/əˈsaɪn/","meaning":"指派；分配","scene":"给别人安排工作，留意中间的 /s/ 音。","rows":[["常见搭配","assign someone to a job 派某人做一项工作，assign a task to someone 把任务分给某人。"],["动词变化","三单 assigns　过去式和过去分词 assigned　-ing 形式 assigning"],["相关词","比 give 更强调分工，assignment 可以指任务或作业。"]],"ex":[["安排维修","The new manager <em>assigned</em> a technician to our building.","新经理安排了一名维修技师负责我们这栋楼。"]]}],
+"extra":[["跟室友说","Am I <em>on the hook for</em> the repair bill?","这笔维修费得我掏吗？（口语，带点担心）"],["向前台确认","Will I be <em>charged</em> for the repair?","这次维修要向我收费吗？（中性）"]]
+}

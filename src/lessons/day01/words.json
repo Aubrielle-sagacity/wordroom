@@ -1,0 +1,412 @@
+[
+  {
+    "word": "garage",
+    "num": 1502,
+    "ipa": "/ɡəˈrɑːʒ/",
+    "mode": "会说会写",
+    "scene": "听到室友说 in the garage，先想到家里停车或放杂物的车库。在等车修好的语境里，at the garage 则指车还在汽修厂。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>n.</b> 车库 · a two-car garage 双车位车库　<b>n.</b> 汽修厂 · take the car to a garage 送车去修"
+      ],
+      [
+        "熟词辨析",
+        "<b>parking spot</b> 是一个车位，<b>parking lot</b> 常指露天停车场，<b>parking garage</b> 是有顶的停车楼或车库。"
+      ],
+      [
+        "生活用语",
+        "<b>garage door</b> 车库门　<b>garage sale</b> 在自家办的旧物出售活动。美国人也常说 <b>auto repair shop</b>（汽修厂）。"
+      ]
+    ],
+    "ex": [
+      [
+        "室友短信",
+        "I left your bike in the <em>garage</em>, next to the lawn mower.",
+        "我把你的自行车放在车库里了，就在割草机旁边。"
+      ],
+      [
+        "修车改约",
+        "My car’s still at the <em>garage</em>. Can you give me a ride to campus?",
+        "我的车还在修理厂。你能捎我去学校吗？"
+      ],
+      [
+        "学术表达",
+        "The study compared air quality inside and outside a parking <em>garage</em>.",
+        "这项研究比较了停车楼内外的空气质量。"
+      ]
+    ],
+    "meaning": "车库；汽车修理厂",
+    "pos": "n.",
+    "topic": "找地方"
+  },
+  {
+    "word": "lobby",
+    "num": 678,
+    "ipa": "/ˈlɑːbi/",
+    "mode": "会说会写",
+    "scene": "在酒店或公寓大堂碰面，用 lobby。新闻里常用 lobby 作动词，表示游说。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>n.</b> 大堂 · in the lobby 在大堂　<b>v.</b> 游说 · lobby the city for better bus service 游说市政府改善公交服务"
+      ],
+      [
+        "熟词辨析",
+        "<b>entrance</b> 是入口，<b>lobby</b> 是进门后的大厅，<b>front desk</b> 是前台。说 at the front desk，碰头地点更具体。"
+      ],
+      [
+        "相关词与变形",
+        "<b>lobbyist</b> 游说者　<b>三单</b> lobbies　<b>过去式和过去分词</b> lobbied　<b>-ing</b> lobbying"
+      ]
+    ],
+    "ex": [
+      [
+        "接朋友",
+        "I’m in the <em>lobby</em>, right by the mailboxes. Come on down.",
+        "我在大堂，就在信箱旁边。你下来吧。"
+      ],
+      [
+        "校园新闻",
+        "Students <em>lobbied</em> the city to add a late-night bus route.",
+        "学生们游说市政府增开一条深夜公交线路。"
+      ],
+      [
+        "学术表达",
+        "Researchers tracked how visitors moved through the museum <em>lobby</em>.",
+        "研究人员记录了参观者在博物馆大厅里的行走路线。"
+      ]
+    ],
+    "meaning": "大堂；游说",
+    "pos": "n. / v.",
+    "topic": "找地方"
+  },
+  {
+    "word": "tenant",
+    "num": 834,
+    "ipa": "/ˈtenənt/",
+    "mode": "会说会写",
+    "scene": "租约里用 tenant 说明谁是承租人。跟同学聊自己住哪儿，常直接说 I rent a place。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>n.</b> 租户，承租人 · a new tenant 新租户　tenant rights 租户权利"
+      ],
+      [
+        "熟词辨析",
+        "<b>tenant</b> 租房，<b>landlord</b> 出租房屋。<b>resident</b> 只说明住在这里，房主也可以是 resident。<b>roommate</b> 是跟你同住的人。"
+      ],
+      [
+        "相关表达",
+        "<b>tenancy</b> 租期 · during the tenancy 在租期内　<b>lease</b> 租约 · sign a lease 签约"
+      ]
+    ],
+    "ex": [
+      [
+        "物业来电",
+        "Are you the <em>tenant</em> listed on the lease for Unit 4B?",
+        "你是 4B 室租约上登记的承租人吗？"
+      ],
+      [
+        "同学闲聊",
+        "I <em>rent a place</em> with two friends a couple of blocks from campus.",
+        "我和两个朋友合租，离学校就两条街。"
+      ],
+      [
+        "学术表达",
+        "The survey asked each <em>tenant</em> how long repairs took.",
+        "调查人员询问了每位租户，维修花了多长时间。"
+      ]
+    ],
+    "meaning": "租户；承租人",
+    "pos": "n.",
+    "topic": "说清身份"
+  },
+  {
+    "word": "technician",
+    "num": 1021,
+    "ipa": "/tekˈnɪʃən/",
+    "mode": "会说会写",
+    "scene": "前台说会派人检查设备，如果还不知道具体工种，可以说 a maintenance technician。平时也常简称 tech。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>n.</b> 技术员，技师 · a maintenance technician 维修技师　a lab technician 实验室技术员"
+      ],
+      [
+        "熟词辨析",
+        "<b>technician</b> 侧重安装、检测或维修。<b>engineer</b> 常参与系统设计或工程实施。明确是修水管的师傅，可直接说 <b>plumber</b>。"
+      ],
+      [
+        "词族与发音",
+        "<b>technical</b> 技术方面的 · technical support 技术支持　<b>technique</b> 技巧 · a repair technique 一种维修技巧。注意 technician 的重音在第二音节。"
+      ]
+    ],
+    "ex": [
+      [
+        "报修回复",
+        "We can send a <em>technician</em> out between noon and two. Will you be home?",
+        "我们可以安排技师中午十二点到两点之间上门。你在家吗？"
+      ],
+      [
+        "室友短信",
+        "The <em>tech</em> just called. She’s about ten minutes away.",
+        "维修师傅刚打了电话。她大概再过十分钟就到。"
+      ],
+      [
+        "学术表达",
+        "A lab <em>technician</em> tested each water sample twice.",
+        "实验室技术员对每份水样都检测了两次。"
+      ]
+    ],
+    "meaning": "技术员；技师",
+    "pos": "n.",
+    "topic": "说清身份"
+  },
+  {
+    "word": "faucet",
+    "num": 1510,
+    "ipa": "/ˈfɑːsɪt/",
+    "mode": "会说会写",
+    "scene": "在美国厨房或浴室报修，指控制出水的龙头用 faucet。英国人通常说 tap。美式英语里“自来水”也说 tap water。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>n.</b> 水龙头 · the kitchen faucet 厨房水龙头　turn the faucet on / off 打开或关上水龙头"
+      ],
+      [
+        "熟词辨析",
+        "<b>sink</b> 是水槽，<b>faucet</b> 是龙头，<b>pipe</b> 是管道。水从台面下方流出来，可先说 under the sink，方便师傅定位。"
+      ],
+      [
+        "相关表达",
+        "<b>a dripping faucet</b> 滴水的龙头　<b>leave the water running</b> 让水一直流着。日常提醒室友关水，用 turn off the water 就很自然。"
+      ]
+    ],
+    "ex": [
+      [
+        "报修电话",
+        "The kitchen <em>faucet</em> won’t shut off all the way.",
+        "厨房的水龙头怎么也关不严。"
+      ],
+      [
+        "室友提醒",
+        "Could you turn off the <em>faucet</em> while you brush your teeth?",
+        "你刷牙的时候能把水龙头关了吗？"
+      ],
+      [
+        "学术表达",
+        "The team measured how much water flowed from each <em>faucet</em> in one minute.",
+        "研究团队测量了每个水龙头一分钟的出水量。"
+      ]
+    ],
+    "meaning": "水龙头",
+    "pos": "n.",
+    "topic": "描述故障"
+  },
+  {
+    "word": "leak",
+    "num": 1305,
+    "ipa": "/liːk/",
+    "mode": "会说会写",
+    "scene": "水从接缝渗出来、管道漏水，用 leak。若要描述一滴一滴往下掉的样子或声音，用 drip。报修说 There’s a leak under the sink 就能讲清楚。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>v.</b> 渗漏 · Water is leaking out. 水正往外渗。　<b>n.</b> 漏水，漏点 · fix a leak 修补漏点。引申义有 leak information 泄露信息。"
+      ],
+      [
+        "词族与辨析",
+        "<b>leaky</b> 漏的 · a leaky pipe 漏水的管子。<b>spill</b> 常指把液体洒出来，如 I spilled my coffee. 我把咖啡洒了。"
+      ],
+      [
+        "动词变化",
+        "<b>三单</b> leaks　<b>过去式和过去分词</b> leaked　<b>-ing</b> leaking"
+      ]
+    ],
+    "ex": [
+      [
+        "现场报修",
+        "The pipe under my sink is <em>leaking</em>. I’ve put a bucket under it.",
+        "我水槽下面的管子在漏水。我在下面放了个桶。"
+      ],
+      [
+        "维修记录",
+        "The same pipe has <em>leaked</em> twice since I moved in.",
+        "从我搬进来起，同一根管子已经漏过两次了。"
+      ],
+      [
+        "学术表达",
+        "A small <em>leak</em> can affect the pressure inside a pipe.",
+        "轻微的渗漏也可能影响管道内的压力。"
+      ]
+    ],
+    "meaning": "渗漏；泄露；漏点",
+    "pos": "v. / n.",
+    "topic": "描述故障"
+  },
+  {
+    "word": "relay",
+    "num": 1079,
+    "ipa": "/rɪˈleɪ/",
+    "mode": "会说会写",
+    "scene": "你把别人说的话传给第三个人，工作场合可以用 relay。请同学顺便捎个口信，pass it on 或 let her know 更随意。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>v.</b> 转达，传递 · relay a message to someone 给某人带话　<b>n.</b> 接力赛 · a relay race 接力赛，名词常读 /ˈriːleɪ/。"
+      ],
+      [
+        "熟词辨析",
+        "<b>tell</b> 只说把事情告诉谁。<b>relay</b> 突出中间有人转达。<b>forward</b> 常指把收到的原邮件或消息转发出去，如 forward the email。"
+      ],
+      [
+        "动词变化",
+        "<b>三单</b> relays　<b>过去式和过去分词</b> relayed　<b>-ing</b> relaying。注意保留 y。"
+      ]
+    ],
+    "ex": [
+      [
+        "前台回电",
+        "I’ve <em>relayed</em> your message to the maintenance supervisor.",
+        "我已经把你的话转给维修主管了。"
+      ],
+      [
+        "请人捎话",
+        "If you see Maya, could you <em>let her know</em> I’ll be home after four?",
+        "你见到玛雅的话，能不能跟她说一声，我四点以后在家？"
+      ],
+      [
+        "学术表达",
+        "Sensors <em>relay</em> temperature data to a central computer.",
+        "传感器将温度数据传输到中央计算机。"
+      ]
+    ],
+    "meaning": "转达；传递；接力赛",
+    "pos": "v. / n.",
+    "topic": "工作交接"
+  },
+  {
+    "word": "delegate",
+    "num": 16,
+    "ipa": "/ˈdeləɡeɪt/",
+    "mode": "会说会写",
+    "scene": "主管把手上的事交给团队去做，用 delegate。面试谈团队合作时，学会放手让别人做事也能说 learn to delegate。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>v.</b> 委派 · delegate a task to someone 把任务交给某人　<b>n.</b> 代表 · a student delegate 学生代表，名词读 /ˈdeləɡət/。"
+      ],
+      [
+        "熟词辨析",
+        "<b>assign</b> 指指定谁做什么，如 assign a technician to a job。<b>delegate</b> 强调把自己的职责分出去。<b>delegation</b> 可指授权或代表团。"
+      ],
+      [
+        "动词变化",
+        "<b>三单</b> delegates　<b>过去式和过去分词</b> delegated　<b>-ing</b> delegating"
+      ]
+    ],
+    "ex": [
+      [
+        "工作交接",
+        "The supervisor <em>delegated</em> routine inspections to her team.",
+        "主管把日常检查交给了手下的团队。"
+      ],
+      [
+        "实习面试",
+        "I used to do everything myself. I’m learning to <em>delegate</em>.",
+        "我以前什么都自己干。现在我在学着把事情分给别人做。"
+      ],
+      [
+        "学术表达",
+        "The study examined how managers <em>delegate</em> tasks to new employees.",
+        "这项研究考察了管理者如何把任务分派给新员工。"
+      ]
+    ],
+    "meaning": "委派；代表",
+    "pos": "v. / n.",
+    "topic": "工作交接"
+  },
+  {
+    "word": "charge",
+    "num": 1035,
+    "ipa": "/tʃɑːrdʒ/",
+    "mode": "会说会写",
+    "scene": "问上门维修收不收费，先找出谁向谁要钱。收费方作主语用 charge，付钱的人作主语用 pay。账单上看到 no charge，表示免费。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>v.</b> 收费 · charge someone $50 for a visit 向某人收 50 美元上门费　<b>n.</b> 费用 · a service charge 服务费　<b>v.</b> 充电 · charge my phone 给手机充电"
+      ],
+      [
+        "熟词辨析",
+        "<b>They charged me $50.</b> 他们收我 50 美元。<b>I paid $50.</b> 我付了 50 美元。<b>It cost $50.</b> 这件事花了 50 美元。"
+      ],
+      [
+        "相关词与变形",
+        "<b>overcharge</b> 多收费　<b>三单</b> charges　<b>过去式和过去分词</b> charged　<b>-ing</b> charging"
+      ]
+    ],
+    "ex": [
+      [
+        "预约前确认",
+        "Do you <em>charge</em> extra for weekend visits?",
+        "你们周末上门要额外收费吗？"
+      ],
+      [
+        "核对账单",
+        "I was <em>charged</em> for two visits, but the tech only came once.",
+        "账单上收了两次上门费，可师傅只来过一次。"
+      ],
+      [
+        "学术表达",
+        "The report compares the fees banks <em>charge</em> for international transfers.",
+        "这份报告比较了各家银行收取的跨境转账手续费。"
+      ]
+    ],
+    "meaning": "收费；充电；费用",
+    "pos": "v. / n.",
+    "topic": "核对费用"
+  },
+  {
+    "word": "bear",
+    "num": 996,
+    "ipa": "/ber/",
+    "mode": "分义掌握",
+    "scene": "租约和报告里的 bear the cost 先做到读懂。平时说谁出钱，用 cover 或 pay for。口语里的 can’t bear 表示受不了。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>v.</b> 承担 · bear the cost 承担费用　忍受 · can’t bear the noise 受不了噪音　<b>n.</b> 熊 · a black bear 一只黑熊"
+      ],
+      [
+        "熟词辨析",
+        "<b>cover</b> 表示负担费用，<b>afford</b> 说有没有能力支付。<b>unbearable</b> 难以忍受的 · unbearable noise 难以忍受的噪音"
+      ],
+      [
+        "不规则变化",
+        "<b>三单</b> bears　<b>过去式</b> bore　<b>过去分词</b> borne　<b>-ing</b> bearing。承担费用用 <b>borne&nbsp;by</b>，出生用 <b>be&nbsp;born</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "租约条文",
+        "The cost of routine repairs will be <em>borne by</em> the owner.",
+        "常规维修的费用由业主承担。"
+      ],
+      [
+        "前台解释",
+        "You won’t have to pay a thing. The owner will <em>cover it</em>.",
+        "你一分钱都不用出。房东会付这笔钱。"
+      ],
+      [
+        "学术表达",
+        "Low-income households may <em>bear</em> a larger share of the cost.",
+        "低收入家庭承担的费用比例可能更高。"
+      ]
+    ],
+    "meaning": "承担；忍受；熊",
+    "pos": "v. / n.",
+    "topic": "核对费用"
+  }
+]

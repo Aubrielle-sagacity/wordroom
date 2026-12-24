@@ -1,0 +1,402 @@
+[
+  {
+    "word": "major",
+    "num": 1503,
+    "ipa": "/ˈmeɪdʒər/",
+    "pos": "n. / v. / adj.",
+    "meaning": "主修专业；主修；主要的",
+    "mode": "会说会写",
+    "scene": "美国同学问 What’s your major? 是想知道你主修什么。介绍自己时，专业可以直接放在 major 前。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a biology major</b> 生物专业的学生　<b>major in biology</b> 主修生物　<b>a major change</b> 重大变化"
+      ],
+      [
+        "熟词辨析",
+        "<b>major</b> 是主修方向，<b>course</b> 是一门课。I’m taking biology. 只说我在学生物，没说它是我的专业。"
+      ],
+      [
+        "动词变化",
+        "三单 majors　过去式和过去分词 majored　现在分词 majoring"
+      ]
+    ],
+    "ex": [
+      [
+        "开学闲聊",
+        "I’m a history <em>major</em>, but I work at the campus radio station.",
+        "我学历史，不过我在校广播台工作。"
+      ],
+      [
+        "选专业",
+        "I’m thinking about <em>majoring</em> in journalism. How much writing is there?",
+        "我在考虑主修新闻学。这个专业要写很多东西吗？"
+      ],
+      [
+        "学术表达",
+        "The study identified cost as a <em>major</em> barrier to college access.",
+        "研究发现，费用是阻碍人们接受大学教育的主要因素之一。"
+      ]
+    ]
+  },
+  {
+    "word": "prerequisite",
+    "num": 958,
+    "ipa": "/priːˈrekwəzɪt/",
+    "pos": "n.",
+    "meaning": "先决条件；先修课",
+    "mode": "会说会写",
+    "scene": "选课系统不让你报名，先查有没有课必须提前修完。跟美国同学聊天时，常把这个词缩成 prereq。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a prerequisite for</b> ……的先决条件　<b>meet the prerequisites</b> 满足先修要求"
+      ],
+      [
+        "熟词辨析",
+        "<b>requirement</b> 泛指要求。毕业前要修的课可以是 a requirement，选下一门课之前必须修完的才是 a prerequisite。"
+      ],
+      [
+        "口语说法",
+        "<b>prereq</b> 是校园口语缩写。给教务处写正式邮件时用全称。"
+      ]
+    ],
+    "ex": [
+      [
+        "选课受阻",
+        "Is statistics a <em>prerequisite</em> for this class?",
+        "选这门课之前得先修统计学吗？"
+      ],
+      [
+        "找老师",
+        "I took the <em>prerequisite</em> at a community college. Does that count?",
+        "我在社区学院修过那门先修课。这样算吗？"
+      ],
+      [
+        "学术表达",
+        "Access to reliable data is a <em>prerequisite</em> for accurate forecasting.",
+        "要做出准确预测，先得能获取可靠的数据。"
+      ]
+    ]
+  },
+  {
+    "word": "compulsory",
+    "num": 187,
+    "ipa": "/kəmˈpʌlsəri/",
+    "pos": "adj.",
+    "meaning": "强制的；必须参加的",
+    "mode": "会说会写",
+    "scene": "看课程规定时，先弄清这项活动能不能不去。美国校园里问同学，用 required 或 have to 往往更自然。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>compulsory attendance</b> 强制出席　<b>compulsory education</b> 义务教育"
+      ],
+      [
+        "熟词辨析",
+        "<b>compulsory</b> 强调规定必须做。<b>optional</b> 表示可以自己选。recommended 只是建议，仍可不去。"
+      ],
+      [
+        "口语说法",
+        "<b>Do we have to go?</b> 咱们一定得去吗？问规定也可以说 Is it required?"
+      ]
+    ],
+    "ex": [
+      [
+        "读课纲",
+        "The syllabus says attendance is <em>compulsory</em> for the first lab.",
+        "课纲上写着第一次实验课必须到场。"
+      ],
+      [
+        "新生报到",
+        "Is the whole orientation <em>compulsory</em>, or just the morning session?",
+        "新生说明会全程都要参加，还是只去上午那场就行？"
+      ],
+      [
+        "学术表达",
+        "The paper compares the length of <em>compulsory</em> schooling across countries.",
+        "论文比较了不同国家的义务教育年限。"
+      ]
+    ]
+  },
+  {
+    "word": "tutorial",
+    "num": 299,
+    "ipa": "/tuːˈtɔːriəl/",
+    "pos": "n.",
+    "meaning": "分步教程；辅导课",
+    "mode": "会说会写",
+    "scene": "剪视频时搜到的操作教学叫 tutorial。听英国或澳洲大学的课程安排时，它也常指老师带的小组辅导课。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a video tutorial</b> 视频教程　<b>a tutorial on editing</b> 剪辑教程　<b>attend a tutorial</b> 上辅导课"
+      ],
+      [
+        "熟词辨析",
+        "<b>lecture</b> 以老师讲授为主，<b>tutorial</b> 常带着你练或讨论。<b>tutor</b> 是辅导你的人。"
+      ],
+      [
+        "口语说法",
+        "<b>Can you walk me through it?</b> 能一步步教我吗？适合请同学演示操作。"
+      ]
+    ],
+    "ex": [
+      [
+        "剪辑求助",
+        "I found a <em>tutorial</em> on how to cut out the background noise.",
+        "我找到了一份教人怎么去除背景噪声的教程。"
+      ],
+      [
+        "同学提醒",
+        "Watch the <em>tutorial</em> before you check out a camera from the library.",
+        "从图书馆借相机之前，先看一下操作教程。"
+      ],
+      [
+        "学术表达",
+        "Students who completed the <em>tutorial</em> made fewer errors on the editing task.",
+        "看完教程的学生在剪辑任务中出错更少。"
+      ]
+    ]
+  },
+  {
+    "word": "overlap",
+    "num": 1234,
+    "ipa": "/ˌoʊvərˈlæp/",
+    "pos": "v. / n.",
+    "meaning": "时间重叠；部分相同；重叠部分",
+    "mode": "会说会写",
+    "scene": "两节课只撞了十分钟也可以说 overlap。讨论两篇文章或两个研究主题时，它还表示内容有交集。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>overlap with</b> 和……重叠　<b>overlap by ten minutes</b> 重叠十分钟　名词 <b>an overlap</b> 重叠部分 /ˈoʊvərlæp/"
+      ],
+      [
+        "熟词辨析",
+        "<b>overlap</b> 只说有交集。<b>conflict</b> 用在课表上，强调安排冲突，让你没法兼顾。"
+      ],
+      [
+        "动词变化",
+        "三单 overlaps　过去式和过去分词 overlapped　现在分词 overlapping。后两种双写字母 p。"
+      ]
+    ],
+    "ex": [
+      [
+        "排课",
+        "My lab <em>overlaps</em> with my shift at the bookstore.",
+        "我的实验课和我在书店的班撞时间了。"
+      ],
+      [
+        "调班",
+        "The two classes only <em>overlap</em> by ten minutes. Can I switch sections?",
+        "两节课只重叠十分钟。我能换个班吗？"
+      ],
+      [
+        "学术表达",
+        "The two groups <em>overlapped</em> in age but differed in work experience.",
+        "两组人的年龄有重叠，但工作经验不同。"
+      ]
+    ]
+  },
+  {
+    "word": "handout",
+    "num": 1208,
+    "ipa": "/ˈhændaʊt/",
+    "pos": "n.",
+    "meaning": "分发的讲义或资料",
+    "mode": "会说会写",
+    "scene": "上课迟到，看到大家手里都有一张纸，向旁边的人要一份 handout。电子版讲义也可以这样叫。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a copy of the handout</b> 一份讲义　<b>hand out copies</b> 分发复印件"
+      ],
+      [
+        "熟词辨析",
+        "<b>handout</b> 是发给你的资料，<b>notes</b> 是笔记。Can I see your notes? 是想借看对方记的内容。"
+      ],
+      [
+        "拼写提醒",
+        "名词写成一个词。动词 <b>hand out</b> 分开写，代词放中间，如 hand it out。"
+      ]
+    ],
+    "ex": [
+      [
+        "上课迟到",
+        "Did you grab an extra <em>handout</em> for me?",
+        "你顺手帮我多拿了一份讲义吗？"
+      ],
+      [
+        "小组核对",
+        "The room number is on the back of the <em>handout</em>.",
+        "教室号在讲义背面。"
+      ],
+      [
+        "学术表达",
+        "Each participant received the same one-page <em>handout</em> before the interview.",
+        "访谈前，每位参与者都拿到了一份相同的单页资料。"
+      ]
+    ]
+  },
+  {
+    "word": "gist",
+    "num": 1509,
+    "ipa": "/dʒɪst/",
+    "pos": "n.",
+    "meaning": "大意；要点",
+    "mode": "会说会写",
+    "scene": "没听清整段通知，但知道老师要你做什么，就能说 I got the gist. 听力题问主旨时也用得上。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>get the gist of</b> 抓住……的大意　<b>the gist of the argument</b> 论点的核心"
+      ],
+      [
+        "熟词辨析",
+        "<b>gist</b> 是核心意思，<b>summary</b> 是整理出来的摘要。懂大意可以说 I got the gist，要交摘要则用 write a summary。"
+      ],
+      [
+        "发音提醒",
+        "开头和 job 一样读 /dʒ/。说“听懂大意”时，记住整块搭配 <b>get the gist</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "课后确认",
+        "I got the <em>gist</em>, but when is the first draft due?",
+        "大意我听懂了，不过初稿什么时候交？"
+      ],
+      [
+        "错过开头",
+        "I missed the first few minutes. Can you give me the <em>gist</em>?",
+        "我错过了开头几分钟。能跟我说说大概讲了什么吗？"
+      ],
+      [
+        "学术表达",
+        "Readers often remember the <em>gist</em> of a passage even after they forget the exact wording.",
+        "读者即使忘了原文的具体措辞，也常常还记得文章大意。"
+      ]
+    ]
+  },
+  {
+    "word": "peer",
+    "num": 720,
+    "ipa": "/pɪr/",
+    "pos": "n. / v.",
+    "meaning": "同龄人；同辈；同行；仔细看",
+    "mode": "会说会写",
+    "scene": "课上做 peer review，你和同学互相评作业。论文送去做 peer review，则是请同领域专家评审。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>peer feedback</b> 同伴反馈　<b>peer pressure</b> 同辈压力　<b>peer at</b> 费力地看"
+      ],
+      [
+        "熟词辨析",
+        "<b>classmate</b> 和你同班。<b>peer</b> 只需年龄、阶段或地位相近，不一定认识你。"
+      ],
+      [
+        "动词变化",
+        "三单 peers　过去式和过去分词 peered　现在分词 peering。动词义见到能认即可。"
+      ]
+    ],
+    "ex": [
+      [
+        "写作课",
+        "Can we swap drafts before <em>peer</em> review on Friday?",
+        "周五互评之前，我们能先交换一下初稿吗？"
+      ],
+      [
+        "剪辑现场",
+        "We <em>peered</em> at the tiny screen to see if the shot was in focus.",
+        "我们凑近小屏幕仔细看，想确认这个镜头对焦准不准。"
+      ],
+      [
+        "学术表达",
+        "The study examined how <em>peer</em> feedback influenced students’ revisions.",
+        "这项研究考察了同伴反馈如何影响学生修改文章。"
+      ]
+    ]
+  },
+  {
+    "word": "propose",
+    "num": 1020,
+    "ipa": "/prəˈpoʊz/",
+    "pos": "v.",
+    "meaning": "提出；提议；求婚",
+    "mode": "会说会写",
+    "scene": "组会里拿出一个让大家考虑的方案用 propose。私下约同学换个时间，How about…? 听起来更轻松。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>propose a plan</b> 提出计划　<b>propose doing something</b> 提议做某事　<b>propose to someone</b> 向某人求婚"
+      ],
+      [
+        "熟词辨析",
+        "<b>suggest</b> 适合随口提建议。<b>propose</b> 稍正式，常带具体方案。I propose we meet earlier. 是提议早点碰面。"
+      ],
+      [
+        "动词变化",
+        "三单 proposes　过去式和过去分词 proposed　现在分词 proposing。名词 proposal 表示提案。"
+      ]
+    ],
+    "ex": [
+      [
+        "小组分工",
+        "I <em>propose</em> we film the lunch rush from upstairs.",
+        "我提议咱们从楼上拍午餐高峰。"
+      ],
+      [
+        "同学闲聊",
+        "She <em>proposed</em> to him right after graduation.",
+        "毕业典礼刚结束，她就向他求婚了。"
+      ],
+      [
+        "学术表达",
+        "The authors <em>propose</em> a new way to measure waiting times.",
+        "作者提出了一种测量等待时间的新方法。"
+      ]
+    ]
+  },
+  {
+    "word": "extend",
+    "num": 1019,
+    "ipa": "/ɪkˈstend/",
+    "pos": "v.",
+    "meaning": "延长；扩展；延伸",
+    "mode": "会说会写",
+    "scene": "交作业来不及时，老师可以延长截止时间。学生自己开口通常说 ask for an extension，申请延期。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>extend the deadline</b> 延长截止时间　<b>by two days</b> 延长两天　<b>until Friday</b> 延至周五"
+      ],
+      [
+        "熟词辨析",
+        "<b>extend</b> 让可用时间变长。<b>postpone</b> 把活动推迟，如 postpone the meeting。两者都可能让你多出时间。"
+      ],
+      [
+        "动词变化",
+        "三单 extends　过去式和过去分词 extended　现在分词 extending。名词 extension 可指延期。"
+      ]
+    ],
+    "ex": [
+      [
+        "给老师写信",
+        "Could you <em>extend</em> the deadline until Friday? Our camera stopped working.",
+        "能把截止时间延到周五吗？我们的相机坏了。"
+      ],
+      [
+        "群聊通知",
+        "She <em>extended</em> the deadline by two days, so we have the weekend.",
+        "她把截止时间延了两天，这样我们周末也能做了。"
+      ],
+      [
+        "学术表达",
+        "The researchers <em>extended</em> the study to include students at rural colleges.",
+        "研究人员扩大了研究范围，把乡村地区高校的学生也纳入了研究。"
+      ]
+    ]
+  }
+]

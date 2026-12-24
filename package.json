@@ -1,0 +1,14 @@
+{
+  "name": "wordroom",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.jsx --bundle --minify --legal-comments=none --charset=utf8 --outfile=app.js"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "scheduler": "0.27.0",
+    "esbuild": "0.28.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "title":"同样是想延期，怎么开口？",
+ "recall":[
+  ["I left the tripod in the garage, next to my bike.","三脚架在哪儿？这里的 garage 是修理厂吗？","在车库里，就在自行车旁。这里的 garage 指车库。"],
+  ["Our editor resigned on Monday.","编辑周一做了什么？","编辑周一辞职了。resign 是离开岗位。"],
+  ["The instructor assigned me to the camera crew.","老师让我加入哪个组？","老师把我分到了摄像组。assign 是分派任务或人员。"]
+ ],
+ "pair":[
+  {"word":"require","pos":"v.","ipa":"/rɪˈkwaɪr/","meaning":"要求；需要","scene":"课程有硬性规定，或者完成一件事离不开某样东西。","rows":[["常见搭配","<b>require someone to do something</b> 要求某人做某事　<b>be required to</b> 按规定必须做"],["动词变化","三单 requires　过去式和过去分词 required　现在分词 requiring"],["熟词辨析","和 <b>must</b> 对照。Attendance is required. 意思是必须出席。"]],"ex":[["借设备","The library <em>requires</em> students to show their campus ID.","图书馆要求学生出示校园卡。"]]},
+  {"word":"request","pos":"v. / n.","ipa":"/rɪˈkwest/","meaning":"请求；申请","scene":"向老师或学校正式提出申请，能不能批准由对方决定。","rows":[["常见搭配","<b>request an extension</b> 申请延期　<b>submit a request</b> 提交申请"],["动词变化","三单 requests　过去式和过去分词 requested　现在分词 requesting"],["熟词辨析","<b>ask for</b> 更口语。发邮件申请时可用 request，语气比 require 缓和。"]],"ex":[["发邮件","I’d like to <em>request</em> a two-day extension on the project.","我想申请把项目的交稿时间延后两天。"]]}
+ ],
+ "extra":[["当面商量","Could we have until Friday to turn it in?","我们能周五再交吗？"],["正式邮件","Would it be possible to extend the deadline until Friday?","请问能否将截止时间延至周五？"]]
+}
