@@ -1,0 +1,382 @@
+[
+  {
+    "word": "grind",
+    "ipa": "/ɡraɪnd/",
+    "pos": "v. / n.",
+    "meaning": "磨碎；研磨粗细",
+    "scene": "在咖啡店买整袋豆子，店员问要不要代磨。告诉对方你用什么壶，对方就知道大概要磨多细。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>grind the beans</b> 磨豆子　<b>a coarse grind</b> 粗磨　<b>ground coffee</b> 咖啡粉　<b>coffee grounds</b> 咖啡渣"
+      ],
+      [
+        "熟词辨析",
+        "<b>cut</b> 是切开，<b>grind</b> 是磨成细粒或粉。这里的 <b>ground</b> 是磨过的，和表示地面的名词拼写相同。"
+      ],
+      [
+        "动词变化",
+        "三单 grinds　过去式和过去分词 ground　现在分词 grinding"
+      ]
+    ],
+    "ex": [
+      [
+        "买咖啡豆",
+        "Could you <em>grind</em> these for a French press?",
+        "能帮我把这些豆子磨到适合法压壶的粗细吗？"
+      ],
+      [
+        "合租厨房",
+        "I <em>ground</em> the beans last night so I wouldn't wake you up.",
+        "我昨晚就把豆子磨好了，免得早上把你吵醒。"
+      ],
+      [
+        "学术表达",
+        "All samples were <em>ground</em> to the same particle size before testing.",
+        "测试前，所有样品都磨到了相同的粒径。particle size 指颗粒大小。"
+      ]
+    ],
+    "num": 1356,
+    "mode": "会说会写"
+  },
+  {
+    "word": "brew",
+    "ipa": "/bruː/",
+    "pos": "v. / n.",
+    "meaning": "冲泡；酿造；冲泡好的饮品",
+    "scene": "在办公室茶水间，想知道壶里这批咖啡放了多久。谈具体的冲泡过程时用 brew，随口说做咖啡用 make。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>brew a fresh pot</b> 现煮一壶　<b>cold brew</b> 冷萃咖啡　<b>brewing time</b> 冲泡时间"
+      ],
+      [
+        "熟词辨析",
+        "<b>boil water</b> 是烧开水，<b>brew tea</b> 是用水泡茶。<b>make coffee</b> 也可以指冲杯速溶咖啡。"
+      ],
+      [
+        "动词变化",
+        "三单 brews　过去式和过去分词 brewed　现在分词 brewing"
+      ]
+    ],
+    "ex": [
+      [
+        "茶水间",
+        "Did you just <em>brew</em> this, or has it been sitting here all morning?",
+        "这是刚煮的吗，还是放在这里一上午了？"
+      ],
+      [
+        "咖啡店",
+        "Could I get a small <em>cold brew</em> with a splash of milk?",
+        "来杯小杯冷萃，加一点牛奶好吗？a splash 是少量液体。"
+      ],
+      [
+        "学术表达",
+        "The researchers varied the <em>brewing</em> time but kept the water temperature constant.",
+        "研究人员改变了冲泡时间，但保持水温不变。"
+      ]
+    ],
+    "num": 1340,
+    "mode": "会说会写"
+  },
+  {
+    "word": "aroma",
+    "ipa": "/əˈroʊmə/",
+    "pos": "n.",
+    "meaning": "香气；芳香",
+    "scene": "说刚开袋的咖啡闻起来像巧克力，品鉴时可以说 aroma。平时跟室友说 smells great 更随意。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a nutty aroma</b> 坚果香　<b>the aroma of fresh coffee</b> 新鲜咖啡的香气　<b>aromatic</b> 芳香的"
+      ],
+      [
+        "熟词辨析",
+        "<b>smell</b> 好坏皆可，<b>aroma</b> 常让人想到食物或饮料的香气。闻到焦糊味，日常说 <b>a burnt smell</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "打开包装",
+        "I love the <em>aroma</em> when you first open the bag.",
+        "我特别喜欢刚打开袋子时那股香气。"
+      ],
+      [
+        "试喝交流",
+        "It has a chocolate <em>aroma</em>, but it doesn't taste sweet at all.",
+        "闻着有股巧克力香，喝着却一点也不甜。"
+      ],
+      [
+        "学术表达",
+        "Participants rated the <em>aroma</em> of each sample before taking a sip.",
+        "参与者在尝第一口之前先给每份样品的香气打分。"
+      ]
+    ],
+    "num": 1091,
+    "mode": "会说会写"
+  },
+  {
+    "word": "syrup",
+    "ipa": "/ˈsɪrəp/",
+    "pos": "n.",
+    "meaning": "糖浆；糖浆状液体",
+    "scene": "在美国咖啡店调甜度，糖浆常按压泵次数来算。想保留香草味又不想太甜，可以把用量说清楚。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>one pump of vanilla syrup</b> 一泵香草糖浆　<b>maple syrup</b> 枫糖浆　<b>cough syrup</b> 止咳糖浆"
+      ],
+      [
+        "熟词辨析",
+        "<b>sugar</b> 通常指糖，<b>syrup</b> 是浓稠液体。说 <b>no sugar</b> 容易漏掉调味糖浆，点单时可以直接说 <b>no syrup</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "调整甜度",
+        "Could you do just one pump of vanilla <em>syrup</em>?",
+        "香草糖浆可以只加一泵吗？"
+      ],
+      [
+        "周末早午餐",
+        "Can I get the maple <em>syrup</em> on the side?",
+        "枫糖浆能单独放吗？on the side 表示另装。"
+      ],
+      [
+        "学术表达",
+        "Each cup contained the same amount of <em>syrup</em> to control for sweetness.",
+        "为了控制甜度这个变量，每杯加入的糖浆量都相同。"
+      ]
+    ],
+    "num": 1131,
+    "mode": "会说会写"
+  },
+  {
+    "word": "sweetener",
+    "ipa": "/ˈswiːtənər/",
+    "pos": "n.",
+    "meaning": "甜味剂；增甜用的东西",
+    "scene": "给同事带咖啡，问要不要加甜味剂。日常说 sweetener 常指代糖，广义上糖和蜂蜜也能算。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>an artificial sweetener</b> 人工甜味剂　<b>a packet of sweetener</b> 一小包甜味剂　<b>unsweetened</b> 未加糖或甜味剂的"
+      ],
+      [
+        "熟词辨析",
+        "<b>sweetener</b> 按用途分类，<b>syrup</b> 按形态命名。蜂蜜能增甜，<b>honey</b> 可算一种 sweetener。"
+      ]
+    ],
+    "ex": [
+      [
+        "给同事带咖啡",
+        "Do you want sugar or <em>sweetener</em> in yours?",
+        "你那杯加糖还是代糖？这里把两者并列，后者指代糖。"
+      ],
+      [
+        "自助区",
+        "The <em>sweeteners</em> are over by the lids and straws.",
+        "代糖在杯盖和吸管那边。"
+      ],
+      [
+        "学术表达",
+        "The study compared honey and table sugar as <em>sweeteners</em> in tea.",
+        "这项研究比较了蜂蜜和食糖作为茶饮增甜原料时的表现。"
+      ]
+    ],
+    "num": 1279,
+    "mode": "会说会写"
+  },
+  {
+    "word": "rinse",
+    "ipa": "/rɪns/",
+    "pos": "v. / n.",
+    "meaning": "冲洗；漂洗；漱口",
+    "scene": "换着试喝不同口味，先用清水漱口。用完杯子随手冲一下，也可以用这个词。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>rinse out a mug</b> 冲一下杯子　<b>rinse with water</b> 用水冲洗　<b>give it a rinse</b> 把它冲一冲"
+      ],
+      [
+        "熟词辨析",
+        "<b>wash</b> 泛指清洗，可能要用清洁剂。<b>rinse</b> 重点是用水把残留物冲掉。"
+      ],
+      [
+        "动词变化",
+        "三单 rinses　过去式和过去分词 rinsed　现在分词 rinsing"
+      ]
+    ],
+    "ex": [
+      [
+        "水池边",
+        "Could you <em>rinse out</em> the pitcher before you put it back?",
+        "放回去之前能把那个大水壶冲一下吗？"
+      ],
+      [
+        "试喝现场",
+        "I <em>rinsed</em> my mouth with water, but I could still taste the mint.",
+        "我用水漱了口，可还是能尝到薄荷味。"
+      ],
+      [
+        "学术表达",
+        "Participants <em>rinsed</em> their mouths between samples to reduce the effect of the previous drink.",
+        "参与者在品尝不同样品之间漱口，以减小上一种饮品的影响。"
+      ]
+    ],
+    "num": 1341,
+    "mode": "会说会写"
+  },
+  {
+    "word": "residue",
+    "ipa": "/ˈrezəduː/",
+    "pos": "n.",
+    "meaning": "残留物；残渣",
+    "scene": "洗过的杯盖摸起来还是黏的，或贴纸揭掉后还留着胶。这个词常用来描述附在表面、没去干净的东西。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a sticky residue</b> 黏性残留物　<b>leave a residue</b> 留下残留物　<b>chemical residues</b> 化学残留物"
+      ],
+      [
+        "熟词辨析",
+        "<b>a stain</b> 是看得见的污渍，<b>residue</b> 是实际留下的物质。杯壁可能已经摸不到残留，颜色却还在。"
+      ]
+    ],
+    "ex": [
+      [
+        "清理杯盖",
+        "There's still some sticky <em>residue</em> under the lid.",
+        "杯盖下面还有些黏黏的东西。"
+      ],
+      [
+        "撕价签",
+        "How do I get this sticker <em>residue</em> off my mug?",
+        "杯子上的贴纸残胶怎么去掉？get it off 就是把它弄掉。"
+      ],
+      [
+        "学术表达",
+        "The team tested the cups for traces of detergent <em>residue</em>.",
+        "研究小组检测了杯中是否有微量洗涤剂残留。"
+      ]
+    ],
+    "num": 1358,
+    "mode": "见到能认"
+  },
+  {
+    "word": "tally",
+    "ipa": "/ˈtæli/",
+    "pos": "v. / n.",
+    "meaning": "统计；合计；总数",
+    "scene": "盲测结束后，一人念票，一人在纸上画记号，最后把每种咖啡的票数加起来。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>tally the votes</b> 计票　<b>keep a running tally</b> 持续累计　<b>the final tally</b> 最终票数"
+      ],
+      [
+        "熟词辨析",
+        "<b>count</b> 可以数桌上有几个杯子。<b>tally</b> 常指边记录边汇总，尤其适合票数、得分或分类结果。"
+      ],
+      [
+        "动词变化",
+        "三单 tallies　过去式和过去分词 tallied　现在分词 tallying"
+      ]
+    ],
+    "ex": [
+      [
+        "分配任务",
+        "You call out the names, and I'll <em>tally</em> the votes.",
+        "你来念名字，我来计票。"
+      ],
+      [
+        "公布结果",
+        "The final <em>tally</em> was twelve to ten. That was close!",
+        "最后是十二比十。真是险胜！"
+      ],
+      [
+        "学术表达",
+        "Two students <em>tallied</em> the responses independently and compared their totals.",
+        "两名学生分别独立统计了回答，再核对总数。"
+      ]
+    ],
+    "num": 1348,
+    "mode": "会说会写"
+  },
+  {
+    "word": "skew",
+    "ipa": "/skjuː/",
+    "pos": "v.",
+    "meaning": "使偏向；使结果失真",
+    "scene": "如果只有咖啡社的成员参加调查，能否代表全校？讨论抽样、顺序或极端值把结果带偏时用这个词。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>skew the results</b> 使结果产生偏差　<b>skew the average</b> 拉偏平均数　<b>be skewed toward</b> 偏向……"
+      ],
+      [
+        "熟词辨析",
+        "<b>change</b> 只说有变化。<b>skew</b> 还指出变化有方向，可能让读者误判整体情况。"
+      ],
+      [
+        "动词变化",
+        "三单 skews　过去式和过去分词 skewed　现在分词 skewing"
+      ]
+    ],
+    "ex": [
+      [
+        "招募试喝者",
+        "Would asking only our friends <em>skew</em> the results?",
+        "只问朋友会让结果有偏差吗？"
+      ],
+      [
+        "复盘花费",
+        "One big order <em>skewed</em> our average. Most people spent about five dollars.",
+        "一笔大单拉偏了平均值。大多数人就花了五美元左右。"
+      ],
+      [
+        "学术表达",
+        "Serving the same sample first in every trial could <em>skew</em> the results.",
+        "每轮都先提供同一份样品，可能使结果出现偏差。"
+      ]
+    ],
+    "num": 1191,
+    "mode": "见到能认"
+  },
+  {
+    "word": "preliminary",
+    "ipa": "/prɪˈlɪməneri/",
+    "pos": "adj.",
+    "meaning": "初步的；预备性的",
+    "scene": "第一轮数据刚出来，小组汇报时要让听众知道后面还有验证。在群聊里可以说 so far，表示目前看来。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>preliminary results</b> 初步结果　<b>a preliminary analysis</b> 初步分析　<b>a preliminary round</b> 预赛"
+      ],
+      [
+        "熟词辨析",
+        "<b>preliminary</b> 强调所处阶段早，<b>tentative</b> 强调暂时拿不准。初步数据可能很清楚，结论仍要谨慎。"
+      ]
+    ],
+    "ex": [
+      [
+        "小组群聊",
+        "Do we have any <em>preliminary</em> numbers for tomorrow's meeting?",
+        "明天开会用的初步数据有了吗？"
+      ],
+      [
+        "排练汇报",
+        "Let's call these results <em>preliminary</em>. We still have two groups to go.",
+        "就说这是初步结果吧。我们还有两组没测。"
+      ],
+      [
+        "学术表达",
+        "The <em>preliminary</em> findings suggest a preference for the darker roast among these participants.",
+        "初步结果表明，这批参与者可能更偏爱深烘咖啡。注意结论限定在这群人中。"
+      ]
+    ],
+    "num": 1015,
+    "mode": "会说会写"
+  }
+]

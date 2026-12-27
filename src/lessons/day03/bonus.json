@@ -1,0 +1,86 @@
+{
+  "title": "耳机没声音，你想换货还是退款？",
+  "recall": [
+    [
+      "I parked on the second floor of the garage.",
+      "车停在哪儿？",
+      "停车楼二层。garage 在这里是停车楼。"
+    ],
+    [
+      "The store manager resigned last week.",
+      "经理是离职还是分派工作？",
+      "经理上周辞职了。resign 是辞职。"
+    ],
+    [
+      "They assigned my case to a new agent.",
+      "谁接手了我的问题？",
+      "他们把我的问题分给了一位新客服。assign 是分派。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "v. / n.",
+      "meaning": "换货；交换",
+      "scene": "还想要这款商品，只是要换一件。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>exchange A for B</b> 用甲换乙"
+        ],
+        [
+          "熟词辨析",
+          "<b>return</b> 是退回商品，<b>exchange</b> 还要换回另一件。"
+        ],
+        [
+          "动词变化",
+          "三单 exchanges　过去式和过去分词 exchanged　现在分词 exchanging"
+        ]
+      ],
+      "ex": [
+        [
+          "换颜色",
+          "Could I <em>exchange</em> these for the black ones?",
+          "我能换成黑色的那款吗？"
+        ]
+      ]
+    },
+    {
+      "word": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "n.",
+      "meaning": "退款",
+      "scene": "想拿回钱时，把它当名词用，重音在前。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>get a refund</b> 获得退款　<b>a full refund</b> 全额退款"
+        ],
+        [
+          "熟词辨析",
+          "<b>store credit</b> 只能留在店里抵扣，<b>refund</b> 指退钱。动词读 /rɪˈfʌnd/。"
+        ]
+      ],
+      "ex": [
+        [
+          "退回原卡",
+          "Can I get a <em>refund</em> on the card I used?",
+          "可以把钱退回我付款用的那张卡吗？"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "保留同款",
+      "Could I swap these for another pair?",
+      "能给我换一副同款吗？"
+    ],
+    [
+      "只想退钱",
+      "I'd just like my money back, please.",
+      "麻烦给我退款就好。"
+    ]
+  ]
+}

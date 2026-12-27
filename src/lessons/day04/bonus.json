@@ -1,0 +1,82 @@
+{
+  "title": "哪杯更受欢迎，哪杯品质更好？",
+  "recall": [
+    [
+      "We picked up the cups at the campus store.",
+      "是挑杯子，还是去取杯子？",
+      "去校园商店取杯子。挑选用 pick out，取货用 pick up。"
+    ],
+    [
+      "The grinder came with a defective switch.",
+      "开关出了什么问题？",
+      "磨豆机的开关有故障。defective 强调产品本身有缺陷。"
+    ],
+    [
+      "I got the gist, but I missed the final count.",
+      "我听懂了什么，又漏了什么？",
+      "听懂了大意，但没听清最终票数。gist 是主旨。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "preference",
+      "ipa": "/ˈprefərəns/",
+      "pos": "n.",
+      "meaning": "偏好；更喜欢的选择",
+      "scene": "问参与者喜欢哪杯，答案反映个人口味。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>a preference for</b> 对……的偏好"
+        ],
+        [
+          "熟词辨析",
+          "<b>prefer</b> 是动词，<b>preference</b> 是名词。"
+        ]
+      ],
+      "ex": [
+        [
+          "试喝问卷",
+          "Do you have a <em>preference</em> for either roast?",
+          "这两种烘焙程度里，你有特别偏爱的吗？"
+        ]
+      ]
+    },
+    {
+      "word": "quality",
+      "ipa": "/ˈkwɑːləti/",
+      "pos": "n.",
+      "meaning": "质量；品质",
+      "scene": "讨论一批豆子是否达到事先约定的标准。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>consistent quality</b> 稳定的品质"
+        ],
+        [
+          "熟词辨析",
+          "<b>quality</b> 关注品质，<b>popularity</b> 关注受欢迎程度。"
+        ]
+      ],
+      "ex": [
+        [
+          "采购讨论",
+          "How do we check the <em>quality</em> of the beans?",
+          "我们怎么检查豆子的品质？"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "描述偏好",
+      "More people liked the second cup.",
+      "喜欢第二杯的人更多。"
+    ],
+    [
+      "限定结论",
+      "That alone does not tell us which coffee is better.",
+      "单凭这一点，判断不了哪种咖啡更好。"
+    ]
+  ]
+}

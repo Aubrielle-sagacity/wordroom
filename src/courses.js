@@ -6,7 +6,17 @@ import words02 from './lessons/day02/words.json'
 import dict02 from './lessons/day02/dict.json'
 import bonus02 from './lessons/day02/bonus.json'
 import exercise02 from './lessons/day02/exercise.json'
+import words03 from './lessons/day03/words.json'
+import dict03 from './lessons/day03/dict.json'
+import bonus03 from './lessons/day03/bonus.json'
+import exercise03 from './lessons/day03/exercise.json'
+import words04 from './lessons/day04/words.json'
+import dict04 from './lessons/day04/dict.json'
+import bonus04 from './lessons/day04/bonus.json'
+import exercise04 from './lessons/day04/exercise.json'
 export const courses = [
  {id:'day01',no:'01',title:'校外租房与报修', words,dict,bonus,exercise,slides:24,picture:'./classes/day01/house.png'},
- {id:'day02',no:'02',title:'选课与小组作业',words:words02,dict:dict02,bonus:bonus02,exercise:exercise02,slides:0,picture:'./classes/day02/campus.png'}
+ {id:'day02',no:'02',title:'选课与小组作业',words:words02,dict:dict02,bonus:bonus02,exercise:exercise02,slides:0,picture:'./classes/day02/campus.png'},
+ {id:'day03',no:'03',title:'校园商店与退换货',words:words03,dict:dict03,bonus:bonus03,exercise:exercise03,slides:0,picture:'./classes/day03/store.png'},
+ {id:'day04',no:'04',title:'咖啡盲测与数据解读',words:words04,dict:dict04,bonus:bonus04,exercise:exercise04,slides:0,picture:'./classes/day04/cafe.png'}
 ]

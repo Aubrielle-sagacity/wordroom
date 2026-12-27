@@ -14,7 +14,7 @@ const readerFor=t=>{
  const clip=clipFor(clear(t))
  return clip?.startsWith('midnight-')?'Midnight':clip?.startsWith('jessica-')?'Jessica':''
 }
-const nounNotes={overlap:['n. 重叠部分；共同之处','/ˈoʊvərlæp/'],relay:['n. 接力赛','/ˈriːleɪ/'],delegate:['n. 代表','/ˈdeləɡət/']}
+const nounNotes={use:['n. 使用；coupon use 指优惠券的使用情况','/juːs/'],overlap:['n. 重叠部分；共同之处','/ˈoʊvərlæp/'],relay:['n. 接力赛','/ˈriːleɪ/'],delegate:['n. 代表','/ˈdeləɡət/']}
 const shards={};
 const quick=Object.assign({},...courses.map(c=>c.dict))
 const known=new Map(courses.flatMap(c=>c.words.concat(c.bonus.pair).map(w=>[w.word,w])))
@@ -59,7 +59,7 @@ export default function Reader(){
     if(turn!==stamp.current)return
     if(!window.speechSynthesis)return fail()
     try{
-      const u=new SpeechSynthesisUtterance(t.replace(' [noun]',''))
+      const u=new SpeechSynthesisUtterance(t.replace(/ \[(noun|past)\]/,''))
       u.lang='en-US'
       u.rate=speed*.93
       const voices=speechSynthesis.getVoices()
@@ -164,7 +164,9 @@ export default function Reader(){
  }
  async function lookupAt(e,word,meaning='',source='',noun=false){
    const pos=e.currentTarget.getBoundingClientRect(),key=lower(word),id=++lookupId.current
-   const note=noun?nounNotes[key]:null,recording=note?key+' [noun]':word
+   const past=key==='used'&&['day03','day04'].includes(c.id)
+   const note=noun?nounNotes[key]:past?['v. 使用了（use 的过去式）','/juːzd/']:null
+   const recording=past?'used [past]':noun?key+' [noun]':word
    speak(recording,'lookup:'+key,true)
    const record={word:key,recording,pos,source:source||'第 '+c.no+' 课',ipa:note?.[1]||known.get(key)?.ipa||'',meaning:note?.[0]||meaning||sel(key)?.note||(Object.hasOwn(c.dict,key)?c.dict[key]:Object.hasOwn(quick,key)?quick[key]:''),pending:true}
    setPop(record)
@@ -191,7 +193,7 @@ export default function Reader(){
  function words(s,context=null){
   return s.split(/(\b4B\b|[A-Za-z]+(?:[-’'][A-Za-z]+)*)/g).map((t,i,parts)=>{
    if(i%2===0)return t
-   const noun=(t==='overlap'&&parts[i-2]==='an')||(t==='relay'&&parts[i+2]==='race')||(t==='delegate'&&parts[i-2]==='student')
+   const noun=(t==='use'&&parts[i-2]==='coupon')||(t==='overlap'&&parts[i-2]==='an')||(t==='relay'&&parts[i+2]==='race')||(t==='delegate'&&parts[i-2]==='student')
    return token(t,i,context?.[lower(t)]||'',noun)
   })
  }
@@ -205,7 +207,7 @@ export default function Reader(){
   })
  }
  function sound(t,id,cls='speaker'){
-   const is=playing===(id||clear(t)),label=is?'停止播放':'朗读 '+clear(t).replace(' [noun]',' 的名词读音')
+   const is=playing===(id||clear(t)),label=is?'停止播放':'朗读 '+clear(t).replace(' [noun]',' 的名词读音').replace(' [past]',' 的过去式读音')
    return <button className={cls+(is?' active-sound':'')} aria-label={label} title={is?label:readerFor(t)||label} onClick={e=>{e.stopPropagation();speak(t,id)}}>{is?<Square size={15} fill="currentColor"/>:<Volume2 size={20}/>}</button>
  }
  function save(word,meaning,source='第 '+c.no+' 课',compact=false){
@@ -213,7 +215,12 @@ export default function Reader(){
   return <button title={item?'移出生词本':'加入生词本'} disabled={busy} className={'save '+(item?'saved ':'')+(compact?'compact':'')} onClick={()=>item?write('remove',[item]):valid(key)?write('add',[{word:key,note:meaning||'',source}]):report('请添加英文单词或短语')}><Bookmark size={18} fill={item?'currentColor':'none'}/>{compact?'':item?'已收藏':'加入生词本'}</button>
  }
  function examples(x){
-  return x.ex.map(([l,en,cn],i)=>{const t=clear(en),context=t.startsWith('My car')?{garage:'n. 汽车修理厂；车库'}:t.includes('parking garage')?{garage:'n. 车库。parking garage 指停车楼。'}:
+  return x.ex.map(([l,en,cn],i)=>{const t=clear(en),context=t.includes('height clearance')?{clearance:'n. 净空高度；这里问停车楼限高。'}:
+    t.includes('left side')?{left:'adj. 左边的'}:
+    t.includes('left your package')?{left:'v. 留下，放在（leave 的过去式）'}:
+    t.includes('under Lee')?{under:'prep. 用……的名字登记'}:
+    t.includes('coffee')&&t.includes('ground')?{ground:'研磨过的；grind 的过去分词'}:
+    t.startsWith('My car')?{garage:'n. 汽车修理厂；车库'}:t.includes('parking garage')?{garage:'n. 车库。parking garage 指停车楼。'}:
     t.includes('history major')?{major:'n. 主修某专业的学生。a history major 指历史专业的学生。'}:
     t.includes('major barrier')?{major:'adj. 主要的，重大的。a major barrier 指一大障碍。'}:
     t.includes('proposed to him')?{proposed:'v. 向他求婚。propose 的过去式。'}:null

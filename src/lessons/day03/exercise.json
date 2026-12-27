@@ -1,0 +1,157 @@
+{
+  "title": "周五出发前能拿到耳机吗？",
+  "instruction": "每项用一次，必要时变换词形。短语算一项。故事用过去时，注意不定式和情态动词后的形式。",
+  "bank": [
+    "courier",
+    "redeem",
+    "defective",
+    "bundle",
+    "expiration",
+    "expedite",
+    "clearance",
+    "pick up",
+    "compatible",
+    "coupon"
+  ],
+  "passage": [
+    "Last Monday, I found a pair of headphones on {1} at the campus store. I also had a digital {2} for ten dollars off.",
+    "The {3} date on the offer was Tuesday, so I decided to {4} it right away.",
+    "I chose a {5} that included a case and a charger. Before paying, I checked that the headphones were {6} with my laptop.",
+    "I {7} my order at the store that afternoon. The headphones were {8}. Only the right side worked.",
+    "The store sent a {9} to collect the box from my dorm. I asked if they could {10} the replacement so it would arrive before my trip on Friday."
+  ],
+  "keys": [
+    [
+      1,
+      "clearance",
+      "on 后接名词，指清仓出售。"
+    ],
+    [
+      2,
+      "coupon",
+      "能减十美元的电子券，用单数。"
+    ],
+    [
+      3,
+      "expiration",
+      "修饰 date，表示到期日。"
+    ],
+    [
+      4,
+      "redeem",
+      "决定立即用券，to 后接动词原形。"
+    ],
+    [
+      5,
+      "bundle",
+      "收纳盒、充电器和耳机合在一个套装里。"
+    ],
+    [
+      6,
+      "compatible",
+      "与电脑兼容，用形容词搭配 with。"
+    ],
+    [
+      7,
+      "picked up",
+      "当天下午去取货，过去式只变第一个词。"
+    ],
+    [
+      8,
+      "defective",
+      "只有右边能用，说明耳机有故障。"
+    ],
+    [
+      9,
+      "courier",
+      "店家派来收件的人，用单数。"
+    ],
+    [
+      10,
+      "expedite",
+      "希望早点收到替换品，could 后用原形。"
+    ]
+  ],
+  "trans": [
+    "上周一，我在校园商店看到一款正在清仓的耳机。我还有一张能减十美元的电子优惠券。",
+    "优惠周二到期，所以我决定马上用掉它。",
+    "我选了一个带收纳盒和充电器的套装。付款前，我确认了耳机和我的笔记本电脑兼容。",
+    "那天下午我到店取了货。耳机有故障，只有右边有声音。",
+    "商店派了快递员来宿舍取走盒子。我问能否加急换货，好赶在周五出行前收到。"
+  ],
+  "dict": {
+    "a": "art. 一个，一份",
+    "afternoon": "下午",
+    "also": "也",
+    "and": "conj. 和，并且",
+    "arrive": "到达",
+    "asked": "v. 问；请求（ask 的过去式或过去分词）",
+    "at": "prep. 在；attendance at 表示出席某活动",
+    "away": "离开；right away 立刻",
+    "before": "prep./conj. 在……之前",
+    "box": "盒子",
+    "bundle": "n. / v. 组合装；一捆；捆绑销售",
+    "campus": "n. 校园；campus ID 校园卡",
+    "case": "盒子；客服受理的问题",
+    "charger": "充电器",
+    "checked": "核实了",
+    "chose": "选了（choose 的过去式）",
+    "clearance": "n. 清仓；许可；净空高度",
+    "collect": "领取；上门收取",
+    "compatible": "adj. 兼容的；相容的",
+    "could": "情态动词，能够；也用于委婉请求",
+    "coupon": "n. 优惠券；折价券",
+    "courier": "n. 快递员；快递公司",
+    "date": "日期",
+    "decided": "决定了",
+    "defective": "adj. 有缺陷的；有故障的",
+    "digital": "电子的；数字的",
+    "dollars": "美元",
+    "dorm": "学生宿舍",
+    "expedite": "v. 加快办理；加急处理",
+    "expiration": "n. 到期；期满",
+    "for": "prep. 对于，为了",
+    "found": "v. 找到，发现（find 的过去式）",
+    "friday": "n. 星期五",
+    "from": "prep. 从，来自；距……",
+    "had": "v. 过去完成时助动词；had no idea 完全不知道",
+    "headphones": "耳机",
+    "i": "pron. 我",
+    "if": "conj. 如果；是否",
+    "included": "包括了",
+    "it": "pron. 它，这件事；也可作形式主语",
+    "laptop": "笔记本电脑",
+    "last": "上一个；刚过去的",
+    "monday": "n. 星期一",
+    "my": "det. 我的",
+    "of": "prep. ……的",
+    "off": "减去；从……上取下",
+    "offer": "优惠；提议",
+    "on": "prep. 在……上，在某天；关于",
+    "only": "adj./adv. 唯一的；只，仅仅",
+    "order": "订单；顺序",
+    "pair": "一对；一副",
+    "paying": "付款",
+    "picked": "挑选了；picked up 取了、接了",
+    "redeem": "v. 兑换；使用优惠券；挽回",
+    "replacement": "替换品；更换",
+    "right": "右边的；right away 立即",
+    "sent": "派出；寄出（send 的过去式）",
+    "side": "一边；on the side 另放",
+    "so": "conj. 所以，以便",
+    "store": "商店",
+    "ten": "num. 十",
+    "that": "pron. 那，那件事",
+    "the": "art. 定冠词，指特定的人或事物",
+    "they": "pron. 他们，她们，它们",
+    "to": "prep. 到，向；也用于引出动词原形",
+    "trip": "旅行",
+    "tuesday": "星期二",
+    "up": "向上；pick up 取货、接人；wake up 醒来",
+    "was": "v. 是（be 的过去式）",
+    "were": "v. 是，处于（be 的过去式）；socks were wet 袜子湿了",
+    "with": "和；与；用",
+    "worked": "能正常使用；工作了",
+    "would": "情态动词，用于礼貌地询问或提出请求"
+  }
+}
