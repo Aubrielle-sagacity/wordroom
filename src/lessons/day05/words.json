@@ -1,0 +1,483 @@
+[
+  {
+    "word": "pursue",
+    "ipa": "/pərˈsuː/",
+    "pos": "v.",
+    "meaning": "追求；从事；继续探究",
+    "scene": "招聘人员问你毕业后想往哪个方向走。谈长期发展可以用 pursue，和朋友聊打算入哪一行，常说 get into。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>pursue a career in radio</b> 从事广播行业　<b>pursue a degree</b> 攻读学位　<b>the pursuit of knowledge</b> 对知识的追求"
+      ],
+      [
+        "熟词辨析",
+        "<b>apply for</b> 指申请一个具体职位。<b>pursue</b> 强调朝某个目标持续努力。说 <b>pursue a goal</b>，中间不加 for。"
+      ],
+      [
+        "动词变化",
+        "三单 pursues　过去式和过去分词 pursued　现在分词 pursuing"
+      ]
+    ],
+    "ex": [
+      [
+        "招聘摊位",
+        "What made you want to <em>pursue</em> a career in radio?",
+        "是什么让你想从事广播工作的？"
+      ],
+      [
+        "和室友聊",
+        "I'm still deciding whether to <em>pursue</em> a master's degree or get a job.",
+        "我还在考虑是读硕士还是去工作。"
+      ],
+      [
+        "学术表达",
+        "The study followed students who <em>pursued</em> careers outside their major.",
+        "研究跟踪了从事与所学专业不同的工作的学生。"
+      ]
+    ],
+    "num": 987,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "radio": "n. 广播行业"
+      },
+      {
+        "degree": "n. 学位"
+      },
+      {
+        "major": "n. 主修专业"
+      }
+    ]
+  },
+  {
+    "word": "specialty",
+    "ipa": "/ˈspeʃəlti/",
+    "pos": "n.",
+    "meaning": "专长；特色产品；专科",
+    "scene": "面试官问你最拿手的是什么，回答时说一项具体本领。美国餐馆菜单上看到这个词，想想这家店的招牌菜。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>my specialty</b> 我的专长　<b>a local specialty</b> 当地特产　<b>specialize in</b> 专门从事　英式也常写 <b>speciality</b>"
+      ],
+      [
+        "熟词辨析",
+        "<b>major</b> 是大学主修专业。<b>specialty</b> 是专长或细分领域。主修历史的人，也可能最擅长剪音频。"
+      ]
+    ],
+    "ex": [
+      [
+        "自我介绍",
+        "My major is history, but audio editing is my <em>specialty</em>.",
+        "我主修历史，但剪辑音频是我的拿手活。"
+      ],
+      [
+        "午饭点单",
+        "Is the clam chowder a house <em>specialty</em>?",
+        "蛤蜊浓汤是你们店的招牌菜吗？house 在这里指本店。"
+      ],
+      [
+        "学术表达",
+        "The survey asked medical students which <em>specialty</em> they planned to enter.",
+        "这项调查询问医学生打算进入哪个专科。"
+      ]
+    ],
+    "num": 1504,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "specialty": "n. 专长，拿手的本领"
+      },
+      {
+        "specialty": "n. 招牌菜，特色菜"
+      },
+      {
+        "specialty": "n. 医学专科"
+      }
+    ]
+  },
+  {
+    "word": "profile",
+    "ipa": "/ˈproʊfaɪl/",
+    "pos": "n. / v.",
+    "meaning": "个人资料；人物特写；为某人作专题报道",
+    "scene": "对方让你发一个链接，通常是想看求职平台上的个人页面。编辑说要做一篇 profile，则是在谈人物报道。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>update your profile</b> 更新个人资料　<b>a profile of the host</b> 主持人的人物特写　<b>keep a low profile</b> 保持低调"
+      ],
+      [
+        "熟词辨析",
+        "<b>bio</b> 常是一小段个人简介，可以放在 <b>profile</b> 页面上。<b>portrait</b> 常指肖像，也可以比喻对人物的刻画。"
+      ],
+      [
+        "动词变化",
+        "三单 profiles　过去式和过去分词 profiled　现在分词 profiling"
+      ]
+    ],
+    "ex": [
+      [
+        "投递前",
+        "I put a link to my demo on my <em>profile</em>.",
+        "我把作品小样的链接放在了个人主页上。demo 指用来展示水平的样本。"
+      ],
+      [
+        "校园电台",
+        "We <em>profiled</em> the woman who drives the night bus on campus.",
+        "我们给开校园夜班车的那位女司机做了专题报道。"
+      ],
+      [
+        "学术表达",
+        "The report compares the age <em>profiles</em> of the two audiences.",
+        "报告比较了两组听众的年龄构成。这里指群体特征。"
+      ]
+    ],
+    "num": 1049,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "profile": "n. 个人主页，资料页"
+      },
+      {
+        "profiled": "v. 为……做了人物专题报道"
+      },
+      {
+        "profiles": "n. 构成；age profiles 指年龄构成"
+      }
+    ]
+  },
+  {
+    "word": "pertinent",
+    "ipa": "/ˈpɝːtənənt/",
+    "pos": "adj.",
+    "meaning": "与当前问题直接相关的；切题的",
+    "scene": "申请表只让你列出跟岗位直接相关的经历。写材料可以用 pertinent，和同学聊天说 relevant 或直接问有用没用更自然。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>pertinent to the role</b> 与该职位直接相关　<b>a pertinent question</b> 切中要点的问题　<b>pertinent details</b> 切题的细节"
+      ],
+      [
+        "熟词辨析",
+        "<b>related</b> 表示有联系。<b>pertinent</b> 还要看这条信息能否帮助回答眼前的问题。它比 <b>relevant</b> 更正式。"
+      ]
+    ],
+    "ex": [
+      [
+        "挑选经历",
+        "Is my work at the campus paper <em>pertinent to</em> this internship?",
+        "我在校报做的工作跟这份实习相关吗？"
+      ],
+      [
+        "模拟面试",
+        "That's a <em>pertinent</em> question. We do ask interns to work weekends.",
+        "这个问题问得很实际。我们确实要求实习生周末上班。"
+      ],
+      [
+        "学术表达",
+        "The authors included only studies <em>pertinent to</em> the research question.",
+        "作者只纳入了与该研究问题直接相关的文献。"
+      ]
+    ],
+    "num": 1463,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "paper": "n. 报纸；campus paper 指校报"
+      },
+      {
+        "do": "助动词，在这里加强语气，表示确实"
+      },
+      {
+        "studies": "n. 研究文献"
+      }
+    ]
+  },
+  {
+    "word": "pitch",
+    "ipa": "/pɪtʃ/",
+    "pos": "n. / v.",
+    "meaning": "简短推介；推介；音高",
+    "scene": "招聘会上，对方只给你半分钟。先说你能做什么，再给一个作品例子。向编辑推荐选题也可以用 pitch。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>an elevator pitch</b> 电梯里就能讲完的简短推介　<b>pitch a story to an editor</b> 向编辑推介选题　<b>a high pitch</b> 高音调"
+      ],
+      [
+        "熟词辨析",
+        "<b>suggest</b> 可以只是提议。<b>pitch</b> 里还有说服对方采纳的意思。<b>pitch in</b> 则是搭把手，意思不同。"
+      ],
+      [
+        "动词变化",
+        "三单 pitches　过去式和过去分词 pitched　现在分词 pitching"
+      ]
+    ],
+    "ex": [
+      [
+        "排队等候",
+        "Can I run my <em>pitch</em> by you before I go over there?",
+        "我过去之前，能先把自我介绍说给你听听吗？run it by you 指先听听你的意见。"
+      ],
+      [
+        "编辑会议",
+        "I <em>pitched</em> a story about students who work the night shift.",
+        "我提了个选题，想报道上夜班的学生。"
+      ],
+      [
+        "学术表达",
+        "The researchers measured changes in voice <em>pitch</em> during interviews.",
+        "研究人员测量了访谈过程中说话人音高的变化。"
+      ]
+    ],
+    "num": 1351,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "pitch": "n. 自我推介；run my pitch by you 指先讲给你听、征求意见"
+      },
+      {
+        "pitched": "v. 推介了一个选题"
+      },
+      {
+        "pitch": "n. 音高，指声音的高低"
+      }
+    ]
+  },
+  {
+    "word": "succinct",
+    "ipa": "/səkˈsɪŋkt/",
+    "pos": "adj.",
+    "meaning": "简明扼要的",
+    "scene": "别人说你的回答很 succinct，通常是在夸你用很少的话说清了重点。朋友帮你彩排时可能直接说 keep it short and sweet。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a succinct summary</b> 简明的概述　<b>keep it succinct</b> 说得简练些　<b>put it succinctly</b> 简而言之"
+      ],
+      [
+        "熟词辨析",
+        "<b>short</b> 只说篇幅短。<b>succinct</b> 还说明重点清楚。<b>brief</b> 也很常用，适合请求对方简单介绍。"
+      ]
+    ],
+    "ex": [
+      [
+        "职业中心",
+        "Keep your answer <em>succinct</em>. One example is enough.",
+        "回答简练一点，举一个例子就够了。"
+      ],
+      [
+        "同伴反馈",
+        "Your second version was more <em>succinct</em>, and I could follow it better.",
+        "你第二版更简洁，我也更容易听懂了。"
+      ],
+      [
+        "学术表达",
+        "The abstract provides a <em>succinct</em> account of the methods and findings.",
+        "摘要简要说明了研究方法和主要发现。account 在这里是叙述。"
+      ]
+    ],
+    "num": 149,
+    "mode": "见到能认",
+    "senses": [
+      {},
+      {
+        "follow": "v. 听懂，跟上思路"
+      },
+      {
+        "abstract": "n. 论文摘要",
+        "account": "n. 叙述，说明"
+      }
+    ]
+  },
+  {
+    "word": "rehearse",
+    "ipa": "/rɪˈhɝːs/",
+    "pos": "v.",
+    "meaning": "排练；预演",
+    "scene": "面试前请室友扮演招聘人员，按真实顺序从头走一遍。只想随口说练一遍，可以用 run through。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>rehearse an answer</b> 预演回答　<b>rehearse for an interview</b> 为面试排练　<b>a rehearsal</b> 一次排练"
+      ],
+      [
+        "熟词辨析",
+        "<b>practice</b> 可以反复练某个音。<b>rehearse</b> 常为一次具体表现做准备。<b>memorize</b> 则强调记住原文。"
+      ],
+      [
+        "动词变化",
+        "三单 rehearses　过去式和过去分词 rehearsed　现在分词 rehearsing"
+      ]
+    ],
+    "ex": [
+      [
+        "请室友帮忙",
+        "Can we <em>rehearse</em> the first question while we wait for the bus?",
+        "等公交的时候，我们能练一下第一题吗？"
+      ],
+      [
+        "面试复盘",
+        "I <em>rehearsed</em> so much that I sounded like I was reading a script.",
+        "我练得太多，听起来像在念稿子。"
+      ],
+      [
+        "学术表达",
+        "Participants who <em>rehearsed</em> in pairs reported less anxiety before the talk.",
+        "两人一组排练的参与者自述，在演讲前没那么焦虑。"
+      ]
+    ],
+    "num": 943,
+    "mode": "会说会写",
+    "senses": [
+      {},
+      {
+        "reading": "v. 朗读；reading a script 指照稿念"
+      },
+      {
+        "talk": "n. 演讲"
+      }
+    ]
+  },
+  {
+    "word": "jittery",
+    "ipa": "/ˈdʒɪtəri/",
+    "pos": "adj.",
+    "meaning": "紧张不安的；心慌手抖的",
+    "scene": "在招聘摊位外坐立不安，或喝了太多咖啡手发抖，跟朋友吐槽就能用。正式写作可以描述观察到的具体表现。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>feel jittery</b> 感到紧张不安　<b>make someone jittery</b> 让某人心慌　<b>the jitters</b> 紧张感"
+      ],
+      [
+        "熟词辨析",
+        "<b>nervous</b> 是泛指紧张。<b>jittery</b> 常带有身体静不下来的感觉。<b>excited</b> 侧重兴奋，未必有不安。"
+      ]
+    ],
+    "ex": [
+      [
+        "排队闲聊",
+        "I'm a little <em>jittery</em>. This is my first career fair.",
+        "我有点紧张得坐不住，这是我第一次参加招聘会。"
+      ],
+      [
+        "咖啡店",
+        "I'll stick with decaf. A second cold brew makes me <em>jittery</em>.",
+        "我还是喝低咖啡因的吧。再喝一杯冷萃我就心慌了。"
+      ],
+      [
+        "学术表达",
+        "Several participants described feeling <em>jittery</em> while waiting for the interview.",
+        "几位参与者说，等候面试时他们感到紧张不安。这里沿用受访者的日常说法。"
+      ]
+    ],
+    "num": 1033,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "fair": "n. 展会；career fair 指招聘会"
+      },
+      {
+        "brew": "n. cold brew 指冷萃咖啡"
+      },
+      {}
+    ]
+  },
+  {
+    "word": "adept",
+    "ipa": "/əˈdept/",
+    "pos": "adj.",
+    "meaning": "擅长的；熟练的",
+    "scene": "推荐信里想夸人会处理棘手的事，可以写 adept at，再接具体动作。面试里说自己擅长什么，good at 更口语。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>be adept at doing something</b> 擅长做某事　<b>technically adept</b> 技术娴熟的　<b>adept at editing</b> 善于剪辑"
+      ],
+      [
+        "熟词辨析",
+        "<b>good at</b> 适用面广，<b>adept at</b> 强调熟练。别和 <b>adapt to</b> 搞混，后者是适应变化。"
+      ]
+    ],
+    "ex": [
+      [
+        "推荐同学",
+        "She's <em>adept at</em> getting shy guests to open up.",
+        "她很会让害羞的嘉宾敞开心扉。open up 指愿意多谈自己的事。"
+      ],
+      [
+        "实习经历",
+        "I got pretty <em>adept at</em> cutting long interviews down to a minute.",
+        "我练得挺熟了，能把很长的采访剪到一分钟。"
+      ],
+      [
+        "学术表达",
+        "Experienced listeners were more <em>adept at</em> identifying changes in pitch.",
+        "经验丰富的听众更善于辨别音高的变化。"
+      ]
+    ],
+    "num": 166,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "open": "v. open up 指敞开心扉"
+      },
+      {
+        "pretty": "adv. 挺，相当"
+      },
+      {
+        "pitch": "n. 音高"
+      }
+    ]
+  },
+  {
+    "word": "tentative",
+    "ipa": "/ˈtentətɪv/",
+    "pos": "adj.",
+    "meaning": "暂定的；试探性的；尚不确定的",
+    "scene": "招聘方把下周二先留给你，但还没得到主管确认。看到 tentative，先把日历占上，再问什么时候能定下来。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a tentative date</b> 暂定日期　<b>a tentative conclusion</b> 暂时的结论　<b>tentatively scheduled for</b> 暂定在……"
+      ],
+      [
+        "熟词辨析",
+        "<b>preliminary</b> 说明还在早期，<b>tentative</b> 说明可能改动或把握不足。<b>confirmed</b> 才表示已经确认。"
+      ]
+    ],
+    "ex": [
+      [
+        "约面试",
+        "Let's put down Tuesday as a <em>tentative</em> date.",
+        "咱们先暂定周二吧。put down 在这里是记下来。"
+      ],
+      [
+        "确认排班",
+        "Is Friday still <em>tentative</em>, or can I go ahead and book my train ticket?",
+        "周五还是暂定的吗，还是我现在就可以买火车票了？"
+      ],
+      [
+        "学术表达",
+        "The authors drew a <em>tentative</em> conclusion from a small sample.",
+        "由于样本量较小，作者给出的结论仍有保留。"
+      ]
+    ],
+    "num": 787,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "tentative": "adj. 暂定的，还有可能更改"
+      },
+      {
+        "book": "v. 预订；book a ticket 指订票"
+      },
+      {
+        "tentative": "adj. 尚不确定的，留有余地的"
+      }
+    ]
+  }
+]

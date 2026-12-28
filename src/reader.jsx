@@ -215,7 +215,7 @@ export default function Reader(){
   return <button title={item?'移出生词本':'加入生词本'} disabled={busy} className={'save '+(item?'saved ':'')+(compact?'compact':'')} onClick={()=>item?write('remove',[item]):valid(key)?write('add',[{word:key,note:meaning||'',source}]):report('请添加英文单词或短语')}><Bookmark size={18} fill={item?'currentColor':'none'}/>{compact?'':item?'已收藏':'加入生词本'}</button>
  }
  function examples(x){
-  return x.ex.map(([l,en,cn],i)=>{const t=clear(en),context=t.includes('height clearance')?{clearance:'n. 净空高度；这里问停车楼限高。'}:
+  return x.ex.map(([l,en,cn],i)=>{const t=clear(en),context=x.senses?.[i]??(t.includes('height clearance')?{clearance:'n. 净空高度；这里问停车楼限高。'}:
     t.includes('left side')?{left:'adj. 左边的'}:
     t.includes('left your package')?{left:'v. 留下，放在（leave 的过去式）'}:
     t.includes('under Lee')?{under:'prep. 用……的名字登记'}:
@@ -223,7 +223,7 @@ export default function Reader(){
     t.startsWith('My car')?{garage:'n. 汽车修理厂；车库'}:t.includes('parking garage')?{garage:'n. 车库。parking garage 指停车楼。'}:
     t.includes('history major')?{major:'n. 主修某专业的学生。a history major 指历史专业的学生。'}:
     t.includes('major barrier')?{major:'adj. 主要的，重大的。a major barrier 指一大障碍。'}:
-    t.includes('proposed to him')?{proposed:'v. 向他求婚。propose 的过去式。'}:null
+    t.includes('proposed to him')?{proposed:'v. 向他求婚。propose 的过去式。'}:null)
    return <div className="example" key={i}><div className="ex-tag"><span className={l==='学术表达'?'academic':''}>{l}</span><small lang="en">{readerFor(t)}</small></div>
     <div className="exampleText" onClick={()=>speak(t)}><div className="english">{rich(en,context)}</div>{showCN&&<div className="translation">{cn}</div>}</div>
     {sound(t,null,'read')}</div>})
@@ -314,7 +314,7 @@ export default function Reader(){
  <div className="actions"><button className="searchBtn" onClick={()=>open('search')} aria-label="查单词"><Search size={17}/><span>查单词</span><kbd>/</kbd></button><button className="green" onClick={()=>supplement()}><Plus size={17}/>补单词</button></div></div></header>
  <main className="wrap">
  {page===1?library():page===2?notebook():<>
- <section className="hero" style={{'--picture':'url('+c.picture+')'}}><div className="overline">DAY {c.no}<i/> 雅思托福词汇精讲</div><h1>{c.title}</h1>
+ <section className="hero" data-lesson={c.id} style={{'--picture':'url('+c.picture+')'}}><div className="overline">DAY {c.no}<i/> 雅思托福词汇精讲</div><h1>{c.title}</h1>
  <div className="facts"><span><BookOpen size={17}/>{c.words.length} 个核心词</span><span><AudioLines size={18}/>{c.words.reduce((k,h)=>k+h.ex.length,0)} 条例句</span><span><Headphones size={17}/>双人美音</span></div></section>
  <div className="tabs" ref={bar}><div className="tabbar">{sections.map((s,i)=>{const I=icons[i];return <button key={i} className={part===i?'selected':''} onClick={()=>changePart(i)}><I size={18}/>{s}</button>})}</div>
  {part!==3&&<div className="tools">{part!==2&&<button className="cn" role="switch" aria-checked={showCN} onClick={()=>{cache('cn',!showCN);setCN(!showCN)}}>显示译文<i/></button>}<label className="speed"><select aria-label="朗读速度" value={speed} onChange={e=>{let v=Number(e.target.value);setSpeed(v);cache('speed',v);if(player.current)player.current.playbackRate=v}}>{[.7,.85,1,1.15,1.3].map(n=><option key={n} value={n}>{n===1?'1.0':n}×</option>)}</select><ChevronDown size={15}/></label></div>}</div>

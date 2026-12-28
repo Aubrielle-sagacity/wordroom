@@ -1,0 +1,90 @@
+{
+  "title": "怎么把「我很擅长」说得更有说服力？",
+  "recall": [
+    [
+      "I ground the beans before my morning shift.",
+      "这里的 ground 是地面吗？",
+      "是 grind 的过去式，指早班前磨了咖啡豆。"
+    ],
+    [
+      "The producer assigned me to the sports desk.",
+      "我被派到哪里了？",
+      "制片人把我分到了体育组。assign 是分派。"
+    ],
+    [
+      "The host resigned after the last show.",
+      "主持人接了新任务吗？",
+      "主持人在最后一期节目结束后辞职了。resign 是辞职。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "adapt",
+      "ipa": "/əˈdæpt/",
+      "pos": "v.",
+      "meaning": "适应；改编",
+      "scene": "刚到电台，要适应新的工作节奏。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>adapt to a change</b> 适应变化　<b>adapt a story for radio</b> 把故事改编成广播节目"
+        ],
+        [
+          "熟词辨析",
+          "<b>adapt to</b> 后接你要适应的环境或变化。"
+        ],
+        [
+          "动词变化",
+          "三单 adapts　过去式和过去分词 adapted　现在分词 adapting"
+        ]
+      ],
+      "ex": [
+        [
+          "调整作息",
+          "I had to <em>adapt</em> to the early shift.",
+          "我得适应早班。"
+        ]
+      ]
+    },
+    {
+      "word": "adopt",
+      "ipa": "/əˈdɑːpt/",
+      "pos": "v.",
+      "meaning": "采用；收养",
+      "scene": "团队决定正式采用一种工作方法。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>adopt a policy</b> 采用一项政策　<b>adopt a child</b> 收养孩子"
+        ],
+        [
+          "熟词辨析",
+          "<b>adopt</b> 后直接接采纳的对象。<b>adapt</b> 则常含有调整的意思。"
+        ],
+        [
+          "动词变化",
+          "三单 adopts　过去式和过去分词 adopted　现在分词 adopting"
+        ]
+      ],
+      "ex": [
+        [
+          "改进流程",
+          "Our team <em>adopted</em> a new way to check facts.",
+          "我们团队采用了一种新的事实核查方法。"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "开场介绍",
+      "Hi, I'm Sam. I edit interviews for our campus radio station.",
+      "你好，我叫萨姆。我在校电台做访谈剪辑。"
+    ],
+    [
+      "用作品接话",
+      "I cut a twenty-minute interview down to a minute for the morning show. Would you like to hear the clip?",
+      "我给早间节目把一段二十分钟的采访剪成了一分钟。想听听这段吗？"
+    ]
+  ]
+}

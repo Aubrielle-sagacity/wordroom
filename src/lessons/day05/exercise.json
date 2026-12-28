@@ -1,0 +1,171 @@
+{
+  "title": "校园电台的一分钟作品",
+  "instruction": "每个词用一次，必要时变换词形。文章叙述过去的经历，注意动词原形与过去式的区别。",
+  "bank": [
+    "jittery",
+    "profile",
+    "rehearse",
+    "pertinent",
+    "tentative",
+    "pursue",
+    "adept",
+    "specialty",
+    "succinct",
+    "pitch"
+  ],
+  "passage": [
+    "Last spring, I decided to {1} a career in radio. Audio editing was my {2}, so I added a clip to my online {3}.",
+    "My advisor told me to include only details {4} to the internship. She also helped me write an elevator {5}.",
+    "To keep it {6}, I cut three sentences without losing the main point. That night, my roommate and I {7} the whole thing twice.",
+    "I felt {8} at the career fair. My hands were shaking. Then a producer asked what I was good at.",
+    "I said I was {9} at turning long interviews into short clips. She listened to mine and gave me a {10} date for an interview. She still had to check with her team."
+  ],
+  "keys": [
+    [
+      1,
+      "pursue",
+      "决定走上某条职业道路，decided to 后接动词原形。"
+    ],
+    [
+      2,
+      "specialty",
+      "音频剪辑是我拿手的事，my 后接名词。"
+    ],
+    [
+      3,
+      "profile",
+      "能放上作品链接的线上个人页面。"
+    ],
+    [
+      4,
+      "pertinent",
+      "修饰 details，后接 to，指与岗位直接相关。"
+    ],
+    [
+      5,
+      "pitch",
+      "和 elevator 连用，指短时间内完成的自我推介。"
+    ],
+    [
+      6,
+      "succinct",
+      "删掉三句话又保留重点，体现简明扼要。"
+    ],
+    [
+      7,
+      "rehearsed",
+      "当晚排练了两遍，叙述过去的动作。"
+    ],
+    [
+      8,
+      "jittery",
+      "下一句说手在发抖，说明紧张得静不下来。"
+    ],
+    [
+      9,
+      "adept",
+      "擅长做某事，后接 at 和动名词。"
+    ],
+    [
+      10,
+      "tentative",
+      "还得跟团队确认，日期可能会变。"
+    ]
+  ],
+  "trans": [
+    "去年春天，我决定从事广播工作。音频剪辑是我的专长，于是我在个人主页上放了一段作品。",
+    "我的指导老师让我只保留跟这份实习直接相关的细节。她还帮我写了一段简短的自我推介。",
+    "为了说得简明扼要，我删掉了三句话，保留了重点。那晚，我和室友把整段介绍排练了两遍。",
+    "在招聘会上，我紧张得手都在抖。这时，一位制片人问我擅长什么。",
+    "我说我很擅长把长采访剪成短片段。她听了我的作品，给了一个暂定的面试日期。她还得和团队确认。"
+  ],
+  "dict": {
+    "a": "art. 一个，一份",
+    "added": "添加了（add 的过去式）",
+    "adept": "adj. 擅长的；熟练的",
+    "advisor": "指导老师；顾问",
+    "also": "也",
+    "an": "art. 一，一个，用在元音音素前",
+    "and": "conj. 和，并且",
+    "asked": "v. 问；请求（ask 的过去式或过去分词）",
+    "at": "在；adept at 擅长",
+    "audio": "音频；声音的",
+    "career": "职业；职业生涯",
+    "check": "核实；check with 向……确认",
+    "clip": "音频或视频片段",
+    "clips": "音频或视频片段",
+    "cut": "剪辑；删掉；cut down to 缩短至",
+    "date": "日期",
+    "decided": "决定了",
+    "details": "细节",
+    "editing": "剪辑；编辑",
+    "elevator": "电梯；elevator pitch 简短推介",
+    "fair": "展会；career fair 招聘会",
+    "felt": "感到（felt 是过去式）",
+    "for": "prep. 对于，为了",
+    "gave": "v. 给了（give 的过去式）",
+    "good": "好的；good at 擅长",
+    "had": "v. 过去完成时助动词；had no idea 完全不知道",
+    "hands": "双手",
+    "helped": "帮助了",
+    "her": "pron./det. 她（宾格）；她的",
+    "i": "pron. 我",
+    "in": "在……里",
+    "include": "v. 包括，把……纳入",
+    "internship": "实习岗位；实习经历",
+    "interview": "n. 求职面试",
+    "interviews": "n. 访谈（复数）",
+    "into": "进入；turn A into B 把甲变成乙",
+    "it": "pron. 它，这件事；也可作形式主语",
+    "jittery": "adj. 紧张不安的；心慌手抖的",
+    "keep": "保持；kept 是过去式和过去分词",
+    "last": "上一个；刚过去的",
+    "listened": "听了",
+    "long": "长的；时间久的",
+    "losing": "失去；遗漏",
+    "main": "主要的",
+    "me": "pron. 我（宾格）",
+    "mine": "我的那份；这里代指我的作品",
+    "my": "det. 我的",
+    "night": "夜晚",
+    "online": "线上的",
+    "only": "adj./adv. 唯一的；只，仅仅",
+    "pertinent": "adj. 与当前问题直接相关的；切题的",
+    "pitch": "n. 推介；elevator pitch 指简短的自我推介",
+    "point": "要点；main point 主旨",
+    "producer": "制片人；节目制作人",
+    "profile": "n. 个人主页，个人资料",
+    "pursue": "v. 追求；从事；继续探究",
+    "radio": "广播；radio station 广播电台",
+    "rehearsed": "排练；预演（rehearse 的过去式和过去分词）",
+    "roommate": "n. 室友，合租的人",
+    "said": "v. 说，写着（say 的过去式）",
+    "sentences": "句子（复数）",
+    "shaking": "发抖",
+    "she": "pron. 她",
+    "short": "简短的",
+    "so": "conj. 所以，以便",
+    "specialty": "n. 专长；拿手的事",
+    "spring": "春天",
+    "still": "adv. 仍然，还",
+    "succinct": "adj. 简明扼要的",
+    "team": "团队",
+    "tentative": "adj. 暂定的，尚未确认的",
+    "that": "pron. 那，那件事",
+    "the": "art. 定冠词，指特定的人或事物",
+    "then": "adv. 然后，接着",
+    "thing": "n. 东西，事情。not pay a thing 一分钱也不用付",
+    "three": "三",
+    "to": "prep. 到，向；也用于引出动词原形",
+    "told": "告诉；嘱咐（tell 的过去式）",
+    "turning": "把……变成；turn into 转变为",
+    "twice": "adv. 两次，两倍",
+    "was": "v. 是（be 的过去式）",
+    "were": "v. 是，处于（be 的过去式）；socks were wet 袜子湿了",
+    "what": "什么",
+    "whole": "adj. 整个的，全部的",
+    "with": "和；与；用",
+    "without": "没有；without doing 在不做某事的情况下",
+    "write": "v. 写，撰写"
+  }
+}
