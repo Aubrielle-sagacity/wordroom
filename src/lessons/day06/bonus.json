@@ -1,0 +1,82 @@
+{
+  "title": "拍合照时，这两句话有什么不同？",
+  "recall": [
+    [
+      "Our field trip is tentatively scheduled for Friday.",
+      "周五的行程敲定了吗？",
+      "还没有。tentatively scheduled 表示暂定。"
+    ],
+    [
+      "The instructor assigned us to different groups.",
+      "老师是辞职了，还是给大家分了组？",
+      "老师把我们分到了不同的小组。assigned 是分派，resigned 才是辞职。"
+    ],
+    [
+      "We met on the top floor of the parking garage.",
+      "大家约在哪儿见面？",
+      "在停车楼顶层。parking garage 指停车楼。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "shade",
+      "ipa": "/ʃeɪd/",
+      "pos": "n.",
+      "meaning": "背阴处；阴凉",
+      "scene": "走累了想找个晒不到太阳的地方休息，用 shade。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>in the shade</b> 在阴凉处　<b>provide shade</b> 遮阴"
+        ],
+        [
+          "熟词辨析",
+          "说找地方乘凉，常用 <b>some shade</b>，不用数有几个。"
+        ]
+      ],
+      "ex": [
+        [
+          "找地方坐",
+          "Let's grab a bench in the <em>shade</em>.",
+          "咱们找张背阴的长椅坐吧。"
+        ]
+      ]
+    },
+    {
+      "word": "shadow",
+      "ipa": "/ˈʃædoʊ/",
+      "pos": "n.",
+      "meaning": "投影；影子",
+      "scene": "照片里出现了一个人的轮廓，或地面上有树的影子，用 shadow。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>cast a shadow</b> 投下影子　<b>a long shadow</b> 长长的影子"
+        ],
+        [
+          "熟词辨析",
+          "说一个具体的投影，通常用可数名词。"
+        ]
+      ],
+      "ex": [
+        [
+          "提醒同伴",
+          "Your <em>shadow</em> is in the shot. Could you move over a bit?",
+          "你的影子入镜了。能往旁边挪一点吗？"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "换个凉快的地方",
+      "Could we move into the shade? I'm squinting in the sun.",
+      "能到阴凉处拍吗？阳光晃得我直眯眼。"
+    ],
+    [
+      "调整站位",
+      "If I stand here, my shadow falls across your face.",
+      "我站在这儿的话，影子就打在你脸上了。"
+    ]
+  ]
+}
