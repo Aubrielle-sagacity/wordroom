@@ -1,0 +1,82 @@
+{
+  "title": "原作、复制品，还是赝品？",
+  "recall": [
+    [
+      "Twenty bucks for parking? That's pretty steep.",
+      "steep 在这里说的是坡度吗？",
+      "说的是停车费太贵。bucks 是美元的口语说法。"
+    ],
+    [
+      "Let's sit in the shade. Look at the dog's shadow!",
+      "人坐在哪里？看见了什么？",
+      "shade 是乘凉的阴凉处，shadow 是狗投下的影子。"
+    ],
+    [
+      "They assigned me a spot in the garage the week I resigned.",
+      "分给我什么？那周我做了什么？",
+      "assign 是分配，garage 是车库。那周我辞职了，resign 是辞职。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "original",
+      "ipa": "/əˈrɪdʒənəl/",
+      "pos": "n. / adj.",
+      "meaning": "原作；最初的",
+      "scene": "看展时用 the original 指原件。也能修饰名词，表示最初的。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>see the original</b> 看原作　<b>the original plan</b> 原计划"
+        ],
+        [
+          "熟词辨析",
+          "<b>real</b> 问真假。<b>original</b> 问是不是最初那件。"
+        ]
+      ],
+      "ex": [
+        [
+          "问展品",
+          "Is this the <em>original</em>, or is it on loan to another museum?",
+          "这是原作吗？还是原作借给别的馆了？"
+        ]
+      ]
+    },
+    {
+      "word": "replica",
+      "ipa": "/ˈreplɪkə/",
+      "pos": "n.",
+      "meaning": "仿制品；复制品",
+      "scene": "说按原物样子制作的模型或展品，用 replica。这个词本身不表示骗人。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>a replica of the boat</b> 那艘船的复制品　<b>a full-scale replica</b> 原尺寸复制品"
+        ],
+        [
+          "熟词辨析",
+          "<b>copy</b> 用得更广，文件副本也能叫 copy。<b>replica</b> 常指尽量还原实物外观的复制品。"
+        ]
+      ],
+      "ex": [
+        [
+          "互动体验",
+          "You can pick up the <em>replica</em>, but please leave the original in the case.",
+          "可以拿起复制品看，原件请留在展柜里。"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "先问一句",
+      "Is the vase in the case the original?",
+      "展柜里的花瓶是原件吗？"
+    ],
+    [
+      "听懂回答",
+      "No, it's a replica. The original is in storage.",
+      "不是，是复制品。原件放在库房里。"
+    ]
+  ]
+}

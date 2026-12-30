@@ -82,7 +82,7 @@ main{padding:27px 0 60px}.hero{isolation:isolate;position:relative;background:li
 .spell-actions .green{min-width:112px}
 @media(max-width:620px){.spell-sheet form{padding:18px 20px 21px}.spell-start{gap:5px}.spell-cue{font-size:.78rem;padding:3px 5px;gap:3px}.spell-cue svg{display:none}}
 
-.hero:is([data-lesson="day05"],[data-lesson="day06"]):before{background-size:cover;background-position:50% 50%;mask-image:linear-gradient(to right,transparent,black 32%)}
+.hero:is([data-lesson="day05"],[data-lesson="day06"],[data-lesson="day07"]):before{background-size:cover;background-position:50% 50%;mask-image:linear-gradient(to right,transparent,black 32%)}
 @media(max-width:620px){
- .hero:is([data-lesson="day05"],[data-lesson="day06"]):before{left:55%;right:-5%;background-position:65% 50%;mask-image:linear-gradient(to right,transparent 5%,black 45%)}
+ .hero:is([data-lesson="day05"],[data-lesson="day06"],[data-lesson="day07"]):before{left:55%;right:-5%;background-position:65% 50%;mask-image:linear-gradient(to right,transparent 5%,black 45%)}
 }

@@ -1,0 +1,485 @@
+[
+  {
+    "word": "curator",
+    "ipa": "/kjʊˈreɪtər/",
+    "pos": "n.",
+    "meaning": "策展人；馆藏负责人",
+    "scene": "在校园博物馆想问“为什么选了这件展品”，可以找负责这批藏品的 curator。只想问路，找前台就好。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a museum curator</b> 博物馆策展人　<b>the curator of the exhibition</b> 这次展览的策展人　<b>curate</b> 策划展览"
+      ],
+      [
+        "熟词辨析",
+        "<b>guide</b> 带你参观，<b>curator</b> 研究、挑选或管理展品。同一个人可以身兼两职。"
+      ]
+    ],
+    "ex": [
+      [
+        "校园活动",
+        "The <em>curator</em> is giving a free tour at noon. Wanna go?",
+        "策展人中午会免费带大家参观。想去吗？Wanna go? 是朋友间的随口一问。"
+      ],
+      [
+        "申请实习",
+        "I emailed the <em>curator</em> to ask if the museum takes summer interns.",
+        "我给馆藏负责人发了邮件，问馆里招不招暑期实习生。"
+      ],
+      [
+        "学术表达",
+        "The <em>curator</em> grouped the objects by function to show how people prepared food.",
+        "策展人按用途将展品分组，展示人们过去如何准备食物。"
+      ]
+    ],
+    "num": 1117,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "tour": "n. 有人带领的参观",
+        "giving": "giving a tour 指带人参观"
+      },
+      {
+        "takes": "v. 接收，招收实习生"
+      },
+      {
+        "by": "按照，依据"
+      }
+    ]
+  },
+  {
+    "word": "chronological",
+    "ipa": "/ˌkrɑːnəˈlɑːdʒɪkəl/",
+    "pos": "adj.",
+    "meaning": "按时间顺序的",
+    "scene": "整理照片、写个人经历或描述历史进程时，用 chronological order 指从早到晚的顺序。和朋友说 oldest first 更省事。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>in chronological order</b> 按时间先后　<b>in reverse chronological order</b> 从新到旧　<b>chronologically</b> 按年代顺序地"
+      ],
+      [
+        "熟词辨析",
+        "<b>in order</b> 只说排好了，按什么排要看上下文。<b>in date order</b> 按日期排，说相册时很自然。"
+      ]
+    ],
+    "ex": [
+      [
+        "整理照片",
+        "Are these photos in <em>chronological</em> order, or did you just put your favorites first?",
+        "这些照片是按时间排的，还是你把最喜欢的放前面了？"
+      ],
+      [
+        "就业中心",
+        "List your jobs in reverse <em>chronological</em> order, starting with your current one.",
+        "工作经历按时间倒序写，从你现在的工作写起。"
+      ],
+      [
+        "学术表达",
+        "A <em>chronological</em> account of the floods reveals how the town adapted over time.",
+        "按时间顺序叙述几次洪灾，能看出这座小镇如何逐步适应。"
+      ]
+    ],
+    "num": 1220,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "order": "n. 顺序，排列方式"
+      },
+      {
+        "reverse": "adj. 相反的，从新到旧的"
+      },
+      {
+        "account": "n. 叙述，记载"
+      }
+    ]
+  },
+  {
+    "word": "pottery",
+    "ipa": "/ˈpɑːtəri/",
+    "pos": "n.",
+    "meaning": "陶器；制陶工艺",
+    "scene": "说周末去上陶艺课，或说博物馆里的一批陶器，都用 pottery。通常不可数，单说一件要加 a piece of。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a pottery class</b> 陶艺课　<b>a piece of pottery</b> 一件陶器　<b>make pottery</b> 做陶器"
+      ],
+      [
+        "熟词辨析",
+        "<b>pot</b> 是具体的罐或锅，可以说 <b>two pots</b>。<b>pottery</b> 统称陶器，两件陶器说 <b>two pieces of pottery</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "约同学",
+        "The rec center has a <em>pottery</em> class on Saturdays. Clay is included.",
+        "校园活动中心周六有陶艺课，学费里含陶泥。rec center 是 recreation center 的常用简称。"
+      ],
+      [
+        "逛集市",
+        "I picked up this piece of <em>pottery</em> at a yard sale for two bucks.",
+        "我在邻居家的旧货摊上花两美元淘到了这件陶器。bucks 是美式口语里的美元。"
+      ],
+      [
+        "学术表达",
+        "Fragments of <em>pottery</em> can help researchers trace trade between coastal towns.",
+        "陶器碎片能帮助研究人员追溯沿海城镇之间的贸易往来。"
+      ]
+    ],
+    "num": 930,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "pottery": "n. 制陶工艺；pottery class 陶艺课",
+        "class": "n. 课程"
+      },
+      {
+        "picked": "picked up 表示随手买到，淘到"
+      },
+      {
+        "pottery": "n. 陶器（不可数）"
+      }
+    ]
+  },
+  {
+    "word": "depict",
+    "ipa": "/dɪˈpɪkt/",
+    "pos": "v.",
+    "meaning": "描绘；刻画",
+    "scene": "写看展报告，想交代画面内容或人物形象，用 depict。跟同学指着画聊天，说 show 更自然。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>depict a scene</b> 描绘一个场景　<b>depict someone as</b> 把某人刻画成　<b>depiction</b> 描绘，刻画"
+      ],
+      [
+        "熟词辨析",
+        "<b>describe</b> 常用语言描述。<b>depict</b> 让人想到呈现出的画面或形象。<b>show</b> 语气更日常。"
+      ],
+      [
+        "动词变化",
+        "三单 depicts　过去式和过去分词 depicted　现在分词 depicting"
+      ]
+    ],
+    "ex": [
+      [
+        "看壁画",
+        "The sign says the mural <em>depicts</em> our campus in the 1920s.",
+        "牌子上说，壁画描绘的是上世纪二十年代的校园。"
+      ],
+      [
+        "聊电影",
+        "I grew up there, and I barely recognized the town they <em>depicted</em> in the movie.",
+        "我就在那儿长大，可电影里拍出来的小镇我都快认不出了。"
+      ],
+      [
+        "学术表达",
+        "Early accounts <em>depicted</em> the river as a barrier to trade.",
+        "早期记载把这条河描述成贸易的障碍。as 后面接被赋予的形象。"
+      ]
+    ],
+    "num": 780,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "sign": "n. 说明牌"
+      },
+      {
+        "up": "grew up 指长大"
+      },
+      {
+        "accounts": "n. 记载，叙述（复数）"
+      }
+    ]
+  },
+  {
+    "word": "inscription",
+    "ipa": "/ɪnˈskrɪpʃən/",
+    "pos": "n.",
+    "meaning": "铭文；题字；赠言",
+    "scene": "看到纪念长椅上刻的字，或旧书扉页上写给别人的话，都可以用 inscription。随口问内容可以说 What does it say?",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>an inscription on a bench</b> 长椅上的刻字　<b>a handwritten inscription</b> 手写题字　<b>inscribe</b> 刻写，题写"
+      ],
+      [
+        "熟词辨析",
+        "<b>label</b> 是说明物品信息的标签。<b>inscription</b> 是写或刻在物品本身上的文字。"
+      ]
+    ],
+    "ex": [
+      [
+        "校园散步",
+        "Did you notice the <em>inscription</em> on that bench by the library?",
+        "你注意到图书馆旁那张长椅上的刻字了吗？"
+      ],
+      [
+        "二手书店",
+        "There's an <em>inscription</em> inside the cover. Someone gave this book to Sam in 1986.",
+        "封面内侧有赠言。这本书是有人在 1986 年送给萨姆的。"
+      ],
+      [
+        "学术表达",
+        "The <em>inscription</em> on the base of the statue names the artist.",
+        "雕像底座的铭文记载了艺术家的名字。names 在这里是动词。"
+      ]
+    ],
+    "num": 1328,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "inscription": "n. 长椅上刻的字"
+      },
+      {
+        "inscription": "n. 书上的赠言",
+        "cover": "n. 书的封面"
+      },
+      {
+        "names": "v. 写明姓名，指出是谁"
+      }
+    ]
+  },
+  {
+    "word": "decipher",
+    "ipa": "/dɪˈsaɪfər/",
+    "pos": "v.",
+    "meaning": "辨认难懂的字迹；破译",
+    "scene": "字迹潦草、符号陌生，得费点劲才看懂时用 decipher。跟同学借笔记时，也可以说 make out。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>decipher handwriting</b> 辨认字迹　<b>decipher a code</b> 破译密码　<b>hard to decipher</b> 难以辨认"
+      ],
+      [
+        "熟词辨析",
+        "<b>translate</b> 是把一种语言译成另一种。先 <b>decipher</b> 看清写的是什么，再 <b>translate</b> 把它译出来。"
+      ],
+      [
+        "动词变化",
+        "三单 deciphers　过去式和过去分词 deciphered　现在分词 deciphering"
+      ]
+    ],
+    "ex": [
+      [
+        "借笔记",
+        "Can you <em>decipher</em> my notes? I can't even make out the first word.",
+        "你看得懂我的笔记吗？我连第一个词都认不出来了。"
+      ],
+      [
+        "收快递",
+        "I finally <em>deciphered</em> the apartment number on the package. It's 4B.",
+        "我总算认出了包裹上的公寓门牌号，是 4B。"
+      ],
+      [
+        "学术表达",
+        "Researchers compared repeated symbols to <em>decipher</em> the ancient script.",
+        "研究人员通过比对反复出现的符号来破译古文字。"
+      ]
+    ],
+    "num": 1080,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "out": "make out 指看清，辨认出"
+      },
+      {
+        "number": "n. 公寓门牌号"
+      },
+      {
+        "script": "n. 文字，书写系统"
+      }
+    ]
+  },
+  {
+    "word": "scrutiny",
+    "ipa": "/ˈskruːtəni/",
+    "pos": "n.",
+    "meaning": "仔细审查；密切关注",
+    "scene": "报道学校经费、讨论研究结论是否经得起推敲时用 scrutiny。日常让人再看一眼，说 take a closer look。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>under close scrutiny</b> 在仔细审查下　<b>come under scrutiny</b> 受到审查　<b>stand up to scrutiny</b> 经得起推敲"
+      ],
+      [
+        "熟词辨析",
+        "<b>attention</b> 可能只是引人注意。<b>scrutiny</b> 往往带着问题仔细检查，常关心有没有错。通常不可数。"
+      ]
+    ],
+    "ex": [
+      [
+        "校园新闻",
+        "The student council's travel expenses have come under <em>scrutiny</em>.",
+        "学生会的差旅开支最近受到了审查。"
+      ],
+      [
+        "社团报账",
+        "With our budget under <em>scrutiny</em>, we'd better keep every receipt.",
+        "现在有人仔细查我们的预算，每张小票都得留好。"
+      ],
+      [
+        "学术表达",
+        "The claim that the two samples share a common origin does not stand up to <em>scrutiny</em>.",
+        "认为两份样本同源的说法经不起推敲。"
+      ]
+    ],
+    "num": 275,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "come": "come under scrutiny 指受到审查"
+      },
+      {
+        "keep": "v. 留存，保管"
+      },
+      {
+        "stand": "stand up to scrutiny 表示经得起推敲"
+      }
+    ]
+  },
+  {
+    "word": "forgery",
+    "ipa": "/ˈfɔːrdʒəri/",
+    "pos": "n.",
+    "meaning": "赝品；伪造行为",
+    "scene": "有人故意把假画、假文件冒充真品时用 forgery。说某一件赝品用 a forgery，说伪造这种行为通常不加冠词。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a clever forgery</b> 高明的赝品　<b>art forgery</b> 艺术品伪造　<b>forge a signature</b> 伪造签名"
+      ],
+      [
+        "熟词辨析",
+        "<b>copy</b> 只说明是副本。<b>fake</b> 是日常说的假货。<b>forgery</b> 突出有人刻意造假来骗人。"
+      ]
+    ],
+    "ex": [
+      [
+        "逛展闲聊",
+        "That painting we saw upstairs turned out to be a <em>forgery</em>.",
+        "咱们在楼上看的那幅画，后来发现是幅赝品。"
+      ],
+      [
+        "校园报纸",
+        "The campus paper ran a story about a student accused of <em>forgery</em>.",
+        "校报刊登了一篇报道，讲一名学生被指控造假。ran a story 指刊登报道。"
+      ],
+      [
+        "学术表达",
+        "The presence of modern ink suggests that the letter may be a <em>forgery</em>.",
+        "检测到现代墨水，说明这封信可能是伪造的。may 保留了判断的余地。"
+      ]
+    ],
+    "num": 941,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "forgery": "n. 赝品，具体指一幅假画"
+      },
+      {
+        "forgery": "n. 伪造行为（不可数）",
+        "paper": "n. 报纸，campus paper 校报"
+      },
+      {
+        "forgery": "n. 伪造的信件"
+      }
+    ]
+  },
+  {
+    "word": "preservation",
+    "ipa": "/ˌprezərˈveɪʃən/",
+    "pos": "n.",
+    "meaning": "保护；保存；保鲜",
+    "scene": "谈老建筑、老照片如何长期保存，或食物如何防腐时用 preservation。日常更常用动词 preserve 或说 keep it safe。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>historic preservation</b> 历史建筑与遗迹保护　<b>food preservation</b> 食品保藏　<b>preserve</b> 保存，保护"
+      ],
+      [
+        "熟词辨析",
+        "<b>protection</b> 泛指防止伤害。<b>preservation</b> 着重长期保存。<b>restoration</b> 是把已经受损的东西修复。"
+      ]
+    ],
+    "ex": [
+      [
+        "社区活动",
+        "I signed up for a food <em>preservation</em> workshop at the county fair.",
+        "我报名参加了县集市上的食品保藏体验课。"
+      ],
+      [
+        "校园募捐",
+        "Part of the ticket price goes toward the <em>preservation</em> of the old theater.",
+        "票款中有一部分会用于保护这座老剧院。"
+      ],
+      [
+        "学术表达",
+        "Stable humidity is essential for the long-term <em>preservation</em> of paper documents.",
+        "湿度稳定对纸质文献的长期保存至关重要。"
+      ]
+    ],
+    "num": 202,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "preservation": "n. 保藏，防止食品变质"
+      },
+      {
+        "preservation": "n. 对老建筑的保护"
+      },
+      {
+        "paper": "adj. 纸质的",
+        "preservation": "n. 长期保存"
+      }
+    ]
+  },
+  {
+    "word": "heritage",
+    "ipa": "/ˈherɪtɪdʒ/",
+    "pos": "n.",
+    "meaning": "文化遗产；传统与传承",
+    "scene": "讲家里的语言、食谱，或社区世代相传的文化时用 heritage。说继承来的房产，一般用 inheritance。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>cultural heritage</b> 文化遗产　<b>shared heritage</b> 共同的文化传统　<b>celebrate our heritage</b> 弘扬我们的传统"
+      ],
+      [
+        "熟词辨析",
+        "<b>history</b> 讲过去发生了什么。<b>heritage</b> 关注过去留给今天的东西。<b>inheritance</b> 常指继承的财产。"
+      ]
+    ],
+    "ex": [
+      [
+        "聊家常",
+        "Making dumplings with my grandma is one way I stay connected to my <em>heritage</em>.",
+        "和奶奶一起包饺子，是我延续家里文化传统的一种方式。"
+      ],
+      [
+        "校园社团",
+        "We're putting together a cookbook for Asian American and Pacific Islander <em>Heritage</em> Month.",
+        "我们正在为亚裔美国人和太平洋岛民传统月编一本食谱。"
+      ],
+      [
+        "学术表达",
+        "Oral histories can help preserve a community's cultural <em>heritage</em>.",
+        "口述历史有助于保存一个社区的文化遗产。"
+      ]
+    ],
+    "num": 671,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "heritage": "n. 家里传下来的文化传统"
+      },
+      {
+        "putting": "putting together 指在汇编、整理"
+      },
+      {
+        "heritage": "n. 文化遗产"
+      }
+    ]
+  }
+]
