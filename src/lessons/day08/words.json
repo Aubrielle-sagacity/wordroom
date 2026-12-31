@@ -1,0 +1,488 @@
+[
+  {
+    "word": "shrink",
+    "ipa": "/ʃrɪŋk/",
+    "pos": "v.",
+    "meaning": "缩水；缩小；减少",
+    "scene": "在公寓洗衣房说毛衣洗小了，或跟室友算账发现可用的钱变少了，都能用 shrink。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>shrink in the wash</b> 洗后缩水　<b>a shrinking budget</b> 不断缩减的预算　<b>shrink by half</b> 缩减一半"
+      ],
+      [
+        "熟词辨析",
+        "<b>shrink</b> 可以说衣服自己缩水了。<b>cut</b> 强调有人主动削减，比如 <b>cut spending</b> 削减开支。"
+      ],
+      [
+        "动词变化",
+        "三单 shrinks　过去式 shrank　过去分词 shrunk　现在分词 shrinking"
+      ]
+    ],
+    "ex": [
+      [
+        "公用洗衣房",
+        "My favorite sweater <em>shrank</em> in the dryer. Now it fits my little sister.",
+        "我最爱的毛衣烘缩水了，现在我妹妹穿正好。过去式是 shrank。"
+      ],
+      [
+        "跟室友算账",
+        "My grocery budget has <em>shrunk</em> since the rent went up.",
+        "房租涨了以后，我买菜的预算就缩水了。has 后面用 shrunk。"
+      ],
+      [
+        "学术表达",
+        "As household incomes fall, demand for restaurant meals tends to <em>shrink</em>.",
+        "随着家庭收入下降，人们外出就餐的需求往往会减少。"
+      ]
+    ],
+    "num": 355,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "shrank": "v. 衣物缩水了，shrink 的过去式",
+        "little": "little sister 指妹妹"
+      },
+      {
+        "shrunk": "v. 缩减，shrink 的过去分词",
+        "since": "从……以来",
+        "rent": "n. 房租"
+      },
+      {
+        "fall": "v. 下降，减少",
+        "as": "随着",
+        "shrink": "v. 减少，萎缩"
+      }
+    ]
+  },
+  {
+    "word": "frugal",
+    "ipa": "/ˈfruːɡəl/",
+    "pos": "adj.",
+    "meaning": "节俭的；不浪费的",
+    "scene": "夸朋友会过日子，用 frugal。说自己最近得省着点花，口语里也常说 I'm watching my spending.",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>frugal habits</b> 节俭的习惯　<b>be frugal with money</b> 花钱节制　<b>frugality</b> 节俭"
+      ],
+      [
+        "熟词辨析",
+        "<b>frugal</b> 说钱花得有分寸。说人 <b>cheap</b> 容易被听成小气。说东西 <b>cheap</b> 可以只是价格低。"
+      ]
+    ],
+    "ex": [
+      [
+        "同事闲聊",
+        "I'm trying to be more <em>frugal</em>, so I've been packing my lunch.",
+        "我想省着点花，所以最近都自己带午饭。pack lunch 指把午饭装好带走。"
+      ],
+      [
+        "合租日常",
+        "My roommate's pretty <em>frugal</em>, but she always tips well.",
+        "我室友平时挺节省的，但给小费从不小气。pretty 在这里是“挺”。"
+      ],
+      [
+        "学术表达",
+        "The interviews suggest that <em>frugal</em> habits can persist even after incomes rise.",
+        "访谈显示，即使收入提高，节俭的习惯也可能延续下去。"
+      ]
+    ],
+    "num": 964,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "packing": "packing my lunch 指准备自带的午饭"
+      },
+      {
+        "tips": "v. 给小费，tips well 指小费给得大方"
+      },
+      {
+        "rise": "v. 上升，增长"
+      }
+    ]
+  },
+  {
+    "word": "subscribe",
+    "ipa": "/səbˈskraɪb/",
+    "pos": "v.",
+    "meaning": "订阅；付费使用；赞同",
+    "scene": "问朋友订了哪个流媒体平台，用 subscribe to。论文中如果后面接观点，意思常是赞同。两种用法都别漏掉 to。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>subscribe to a newsletter</b> 订阅简报　<b>subscribe to a view</b> 认同某种观点　<b>subscription</b> 订阅；订阅费"
+      ],
+      [
+        "熟词辨析",
+        "<b>follow</b> 一个账号是关注动态。<b>subscribe</b> 强调持续接收内容或使用服务，可能收费，也可能免费。"
+      ],
+      [
+        "动词变化",
+        "三单 subscribes　过去式和过去分词 subscribed　现在分词 subscribing"
+      ]
+    ],
+    "ex": [
+      [
+        "核对账单",
+        "Do we still <em>subscribe</em> to that streaming service? I haven't watched anything in months.",
+        "我们还在订那个流媒体平台吗？我都好几个月没看了。"
+      ],
+      [
+        "校园资讯",
+        "I <em>subscribed</em> to the campus newsletter for the free concert listings.",
+        "为了看免费音乐会的演出信息，我订了校园简报。"
+      ],
+      [
+        "学术表达",
+        "Few researchers <em>subscribe</em> to the view that income alone determines happiness.",
+        "很少有研究者认同仅凭收入就能决定幸福感的观点。"
+      ]
+    ],
+    "num": 19,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "subscribe": "v. 付费订阅流媒体服务"
+      },
+      {
+        "subscribed": "v. 订阅了简报（subscribe 的过去式）"
+      },
+      {
+        "subscribe": "v. 认同，赞同某种观点"
+      }
+    ]
+  },
+  {
+    "word": "premium",
+    "ipa": "/ˈpriːmiəm/",
+    "pos": "n. / adj.",
+    "meaning": "额外费用；保险费；高端的",
+    "scene": "跟室友看房时，pay a premium 是为了某个优点多花钱。看到保险账单上的 premium，指的是保费。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>pay a premium for</b> 为……多花钱　<b>a monthly premium</b> 每月保费　<b>a premium plan</b> 高级套餐"
+      ],
+      [
+        "熟词辨析",
+        "<b>fee</b> 是某项服务的费用。<b>a premium</b> 可以指比普通价格多付的部分。<b>a premium seat</b> 则是高级座位。"
+      ]
+    ],
+    "ex": [
+      [
+        "看房比较",
+        "Would you pay a <em>premium</em> for a place with a washer and dryer?",
+        "为了能在屋里洗衣烘衣，你愿意多付点房租吗？place 在这里指住处。"
+      ],
+      [
+        "车险账单",
+        "My car insurance <em>premium</em> went up again this year.",
+        "我的车险保费今年又涨了。"
+      ],
+      [
+        "学术表达",
+        "The survey examined whether shoppers would pay a <em>premium</em> for locally grown food.",
+        "调查研究了消费者是否愿意为本地种植的食品多付钱。"
+      ]
+    ],
+    "num": 329,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "premium": "n. 为住房条件多付的费用",
+        "place": "n. 住处"
+      },
+      {
+        "premium": "n. 保险费；car insurance premium 车险保费"
+      },
+      {
+        "premium": "n. 额外费用；这里指愿意多付的钱"
+      }
+    ]
+  },
+  {
+    "word": "amenity",
+    "ipa": "/əˈmenəti/",
+    "pos": "n.",
+    "meaning": "配套设施；便利条件",
+    "scene": "看美国公寓招租广告时，点开 Amenities 一栏就能看到健身房、洗衣房等配套。列举多项时常用复数。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>building amenities</b> 楼内配套　<b>local amenities</b> 周边生活设施　<b>an added amenity</b> 一项额外的便利设施"
+      ],
+      [
+        "熟词辨析",
+        "<b>facility</b> 指供特定用途的场所或设施。健身房是运动设施，可以叫 <b>sports facility</b>，当它成为租房卖点，就是一项 <b>amenity</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "问房东",
+        "Is bike storage an <em>amenity</em> you charge extra for?",
+        "自行车存放处这项配套要另外收费吗？charge extra 指额外收费。"
+      ],
+      [
+        "带看公寓",
+        "The rooftop deck is nice, but the laundry room is the only <em>amenity</em> I actually use.",
+        "楼顶露台挺好，但我真正常用的配套只有洗衣房。"
+      ],
+      [
+        "学术表达",
+        "Access to neighborhood <em>amenities</em> may influence where students choose to rent.",
+        "能否方便地使用社区配套设施，可能影响学生选择在哪里租房。"
+      ]
+    ],
+    "num": 143,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "storage": "n. 存放处，bike storage 自行车存放处"
+      },
+      {
+        "room": "n. 房间，laundry room 洗衣房"
+      },
+      {
+        "rent": "v. 租房"
+      }
+    ]
+  },
+  {
+    "word": "upkeep",
+    "ipa": "/ˈʌpkiːp/",
+    "pos": "n.",
+    "meaning": "日常维护；保养费用",
+    "scene": "比较两处房子的长期花销，或算养车一年要花多少钱时，用 upkeep 把日常保养和相关费用概括起来。通常不可数。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>the upkeep of a building</b> 楼房维护　<b>pay for upkeep</b> 支付养护费用　<b>costly upkeep</b> 昂贵的维护费"
+      ],
+      [
+        "熟词辨析",
+        "<b>repair</b> 是坏了以后修。<b>upkeep</b> 包括平时的保养。<b>maintenance</b> 意思相近，在维修通知里更常见。"
+      ]
+    ],
+    "ex": [
+      [
+        "买二手车",
+        "The car was cheap, but the <em>upkeep</em> is killing me.",
+        "这车买得便宜，可养车费真让我吃不消。is killing me 是朋友间的夸张说法。"
+      ],
+      [
+        "咨询租约",
+        "Who's responsible for the <em>upkeep</em> of the yard, us or the landlord?",
+        "院子平时是我们打理，还是房东打理？"
+      ],
+      [
+        "学术表达",
+        "The estimate includes construction costs but excludes the annual <em>upkeep</em> of the building.",
+        "这份估算计入了建造成本，但没有计入大楼每年的维护费用。"
+      ]
+    ],
+    "num": 204,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "cheap": "adj. 便宜的",
+        "upkeep": "n. 日常养车费用"
+      },
+      {
+        "upkeep": "n. 日常打理，维护"
+      },
+      {
+        "upkeep": "n. 维护保养费用"
+      }
+    ]
+  },
+  {
+    "word": "exemption",
+    "ipa": "/ɪɡˈzempʃən/",
+    "pos": "n.",
+    "meaning": "豁免；免除某项义务",
+    "scene": "本来人人都要遵守一条规定，但你的情况特殊，可以问学校能不能申请 exemption。说免除哪项要求，后面用 from。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>apply for an exemption</b> 申请豁免　<b>an exemption from a rule</b> 免于遵守某项规定　<b>be exempt from</b> 可免于……"
+      ],
+      [
+        "熟词辨析",
+        "<b>discount</b> 是少付一部分钱。<b>exemption</b> 是免除某项义务。单说免收费用，学校也常用 <b>fee waiver</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "问住宿办",
+        "Can I get an <em>exemption</em> from the meal plan requirement if I have a kitchen?",
+        "我住的地方有厨房，能申请免办学校规定的餐饮套餐吗？"
+      ],
+      [
+        "问同学",
+        "Did you get an <em>exemption</em>, or do you still have to live on campus?",
+        "你获批豁免了吗？还是得住校？"
+      ],
+      [
+        "学术表达",
+        "The study compared attendance before and after the school introduced an <em>exemption</em> from the residency rule.",
+        "研究对比了学校允许部分学生免于住校前后的出勤情况。"
+      ]
+    ],
+    "num": 98,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "plan": "n. 套餐；meal plan 校园餐饮套餐"
+      },
+      {
+        "live": "v. 居住；live on campus 住校，读 /lɪv/"
+      },
+      {
+        "residency": "n. 居住，residency rule 指住宿规定"
+      }
+    ]
+  },
+  {
+    "word": "lucrative",
+    "ipa": "/ˈluːkrətɪv/",
+    "pos": "adj.",
+    "meaning": "很赚钱的；收益丰厚的",
+    "scene": "说一份工作或一门生意能赚不少钱，用 lucrative。跟朋友聊兼职，直接说 It pays well. 更随意。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a lucrative job</b> 收入丰厚的工作　<b>a lucrative business</b> 很赚钱的生意　<b>highly lucrative</b> 收益极高的"
+      ],
+      [
+        "熟词辨析",
+        "<b>profitable</b> 指扣除成本后有利润。<b>lucrative</b> 更强调赚得多。说工作薪水高也可以用 <b>well-paid</b>。"
+      ]
+    ],
+    "ex": [
+      [
+        "聊兼职",
+        "Tutoring can be pretty <em>lucrative</em> around finals.",
+        "期末考试前后，做家教还挺挣钱的。finals 在美国校园里常指期末考试。"
+      ],
+      [
+        "毕业去向",
+        "She turned down a <em>lucrative</em> job offer to stay close to her family.",
+        "为了能住在家人附近，她拒绝了一份高薪工作。"
+      ],
+      [
+        "学术表达",
+        "Summer rentals can be a <em>lucrative</em> source of income for homeowners in coastal towns.",
+        "在沿海城镇，夏季出租房屋能给房主带来可观的收入。"
+      ]
+    ],
+    "num": 185,
+    "mode": "见到能认",
+    "senses": [
+      {
+        "around": "在……前后"
+      },
+      {
+        "close": "adj. 距离近，住得离家人近"
+      },
+      {
+        "rentals": "n. 房屋出租"
+      }
+    ]
+  },
+  {
+    "word": "prudent",
+    "ipa": "/ˈpruːdənt/",
+    "pos": "adj.",
+    "meaning": "审慎的；考虑周全的",
+    "scene": "提醒别人做决定前先想想后果，正式一点可以说 It would be prudent to …。和室友说话，比较自然的是 We should probably …。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a prudent decision</b> 审慎的决定　<b>prudent spending</b> 谨慎支出　<b>prudence</b> 审慎"
+      ],
+      [
+        "熟词辨析",
+        "<b>careful</b> 是小心、细心。<b>prudent</b> 侧重提前考虑风险。消费时，<b>frugal</b> 关注省钱，<b>prudent</b> 关注是否稳妥。"
+      ]
+    ],
+    "ex": [
+      [
+        "签租约",
+        "It might be <em>prudent</em> to ask what's included before we sign the lease.",
+        "签租约前，最好先问清楚房租包含哪些项目。语气比较郑重。"
+      ],
+      [
+        "预留开销",
+        "My dad thought it was <em>prudent</em> to set some money aside for car repairs.",
+        "我爸觉得预留一点修车钱比较稳妥。set aside 是留出备用。"
+      ],
+      [
+        "学术表达",
+        "Given the small sample, it would be <em>prudent</em> to treat these results as preliminary.",
+        "考虑到样本较小，把这些结果当作初步发现更为稳妥。"
+      ]
+    ],
+    "num": 339,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "sign": "v. 签署，sign the lease 签租约"
+      },
+      {
+        "set": "set money aside 指留钱备用"
+      },
+      {
+        "given": "prep. 鉴于，考虑到",
+        "sample": "n. 研究样本"
+      }
+    ]
+  },
+  {
+    "word": "workable",
+    "ipa": "/ˈwɜːrkəbəl/",
+    "pos": "adj.",
+    "meaning": "行得通的；切实可行的",
+    "scene": "室友商量怎么分摊开销，有个方案不算完美但能执行，就可以说 workable。口语里一句 That works for me. 就能表示接受。",
+    "rows": [
+      [
+        "词义与搭配",
+        "<b>a workable plan</b> 可行的计划　<b>a workable solution</b> 可行的解决办法　<b>find a workable compromise</b> 找到行得通的折中办法"
+      ],
+      [
+        "熟词辨析",
+        "<b>possible</b> 说有这种可能。<b>workable</b> 说在现有条件下真能执行。能想出来的方案不一定用得起来。"
+      ]
+    ],
+    "ex": [
+      [
+        "分摊房租",
+        "Is a fifty-fifty split <em>workable</em> for you, or should I pay more for the bigger room?",
+        "房租平分你能接受吗？还是我住大房间应该多出一点？"
+      ],
+      [
+        "协商排班",
+        "We finally found a <em>workable</em> schedule. I take mornings, and she takes evenings.",
+        "我们总算排出了可行的班表。我上早班，她上晚班。"
+      ],
+      [
+        "学术表达",
+        "The pilot study tested whether the proposed payment system was <em>workable</em> in smaller schools.",
+        "这项试点研究检验了拟议的付款制度在规模较小的学校里是否行得通。"
+      ]
+    ],
+    "num": 183,
+    "mode": "会说会写",
+    "senses": [
+      {
+        "split": "n. 分摊；a fifty-fifty split 指各承担一半"
+      },
+      {
+        "take": "v. 承担，负责；take mornings 指上早班"
+      },
+      {
+        "pilot": "adj. 试点的，pilot study 指试点研究"
+      }
+    ]
+  }
+]

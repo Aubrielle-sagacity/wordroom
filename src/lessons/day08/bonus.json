@@ -1,0 +1,82 @@
+{
+  "title": "便宜、节俭，还是小气？",
+  "recall": [
+    [
+      "The museum labeled the bowl as a replica.",
+      "这是在说博物馆用赝品骗人吗？",
+      "没有。replica 是复制品，刻意冒充真品才涉及 forgery。"
+    ],
+    [
+      "Can you decipher the handwriting on this receipt?",
+      "要你翻译，还是辨认字迹？",
+      "decipher 是费力辨认。翻译是 translate。"
+    ],
+    [
+      "They assigned me a parking spot in the garage the day before I resigned.",
+      "谁给了我什么？我第二天做了什么？",
+      "他们给我分配了车库里的车位。assign 是分配，resign 是辞职。"
+    ]
+  ],
+  "pair": [
+    {
+      "word": "cheap",
+      "ipa": "/tʃiːp/",
+      "pos": "adj.",
+      "meaning": "便宜的；小气的",
+      "scene": "形容价格可以很中性。直接说某个人 cheap，容易显得不客气。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>cheap tickets</b> 便宜的票　<b>cheap materials</b> 廉价材料"
+        ],
+        [
+          "熟词辨析",
+          "<b>cheap</b> 有时暗示质量差。只想说价格不高，又担心被误解，可以用 <b>inexpensive</b>。"
+        ]
+      ],
+      "ex": [
+        [
+          "朋友吐槽",
+          "He makes good money, but he's too <em>cheap</em> to leave a tip.",
+          "他收入不错，却小气得连小费都舍不得给。"
+        ]
+      ]
+    },
+    {
+      "word": "inexpensive",
+      "ipa": "/ˌɪnɪkˈspensɪv/",
+      "pos": "adj.",
+      "meaning": "价格不高的；不贵的",
+      "scene": "给同学推荐餐馆，想强调价格亲民，用 inexpensive，不会让人以为你在嫌它档次低。",
+      "rows": [
+        [
+          "词义与搭配",
+          "<b>an inexpensive meal</b> 不贵的一餐　<b>relatively inexpensive</b> 相对便宜的"
+        ],
+        [
+          "熟词辨析",
+          "<b>inexpensive</b> 评价价格。<b>frugal</b> 常评价人的花钱习惯，别用 inexpensive 夸室友节俭。"
+        ]
+      ],
+      "ex": [
+        [
+          "推荐餐馆",
+          "There's an <em>inexpensive</em> Thai place across from the library.",
+          "图书馆对面有一家不贵的泰餐馆。"
+        ]
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "随口一问",
+      "Is your roommate cheap?",
+      "你室友是不是有点小气？"
+    ],
+    [
+      "替她解释",
+      "I'd say she's frugal. She saves on groceries but tips well.",
+      "我觉得她是节俭。她买菜会省，但小费给得很大方。"
+    ]
+  ]
+}
